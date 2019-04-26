@@ -1,3 +1,3 @@
-Welcome to the machinevision wiki!
+Welcome to the Machine Vision wiki!
 
-[Category 1](https://github.com/jilltxt/machinevision/wiki/Title)
+[Title](https://github.com/jilltxt/machinevision/wiki/Title)
