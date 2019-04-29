@@ -22,7 +22,7 @@
  </tr>
  <tr>
   <td>Climate change</td>
-  <td>If the setting of the work is explicitly climate change-related, e.g. set in a world after the climate has changed, or if climate change is a clear theme in the work.</td>
+  <td>If the setting is explicitly climate change-related, e.g. set in a world after the climate has changed, or if climate change is a clear theme.</td>
  </tr>
  <tr>
   <td>Companionship</td>
@@ -34,7 +34,7 @@
  </tr>
  <tr>
   <td>Crime</td>
-  <td>Illegal activity is a key theme.</td>
+  <td>Illegal activity.</td>
  </tr>
  <tr>
   <td>Critical</td>
@@ -50,7 +50,7 @@
  </tr>
  <tr>
   <td>Empathy</td>
-  <td>The ability to understand and share the feelings of another is a key theme, e.g. _Bladerunner_ or _Nier: Automata_. Does not include the player’s or viewer’s empathy for characters unless this is an explicit theme of the fiction or narrative, as for instance in _Echo_.</td>
+  <td>The ability to understand and share the feelings of another is a key theme, e.g. <i>Bladerunner</i> or <i>Nier:Automata</i>. Does not include the player’s or viewer’s empathy for characters unless this is an explicit theme of the fiction or narrative, as for instance in <i>Echo</i>.</td>
  </tr>
  <tr>
   <td>Family</td>
@@ -114,7 +114,7 @@
  </tr>
  <tr>
   <td>Playful</td>
-  <td>Can be funny, silly, fun, joyful, whimsical. Not primarily goal-oriented, e.g. _Just Dance_ or _Snapchat_.</td>
+  <td>Can be funny, silly, fun, joyful, whimsical. Not primarily goal-oriented, e.g. <i>Just Dance</i> or <i>Snapchat</i>.</td>
  </tr>
  <tr>
   <td>Race</td>
@@ -158,11 +158,15 @@
  </tr>
  <tr>
   <td>Utopian</td>
+  <td>Set in or about an imagined community or society that possesses highly desirable or nearly perfect qualities for its citizens.</td>
+ </tr>
+ <tr>
+  <td>Violence</td>
   <td></td>
  </tr>
  <tr>
-  <td></td>
-  <td></td>
+  <td>War</td>
+  <td>War or the military is a key theme. Distinguised from the tag “Conflict” by the focus on the mechanics, cruelties, tactics or similar of war rather than on the opposing standpoints or interests as such. Both “War” and “Conflict” may be important in the same work.</td>
  </tr>
 </table>
 
