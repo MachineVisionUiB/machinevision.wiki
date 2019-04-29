@@ -1,3 +1,5 @@
-Text
+Use a screenshot that clearly shows the machine vision relevance of the work, if possible.
+
+---
 
 Go back to the [database guide](https://github.com/jilltxt/machinevision/wiki/Database-guide) home page.
