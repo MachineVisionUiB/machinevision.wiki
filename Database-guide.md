@@ -2,3 +2,4 @@ This is a guide on how to enter works in the database. Go [home](https://github.
 
 * [Title](https://github.com/jilltxt/machinevision/wiki/Title)
 * [Year](https://github.com/jilltxt/machinevision/wiki/Year)
+* [Year](https://github.com/jilltxt/machinevision/wiki/Publication-type)
