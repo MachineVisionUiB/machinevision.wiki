@@ -1,4 +1,4 @@
-Use a screenshot that clearly shows the machine vision relevance of the work, if possible.
+If possible, use a screenshot that clearly shows the machine vision relevance of the work.
 
 ---
 
