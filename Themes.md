@@ -32,6 +32,10 @@
   <td>Conflict</td>
   <td>Between two or more opposed sides or groups with different interests, often with political or ideological basis. The opposing interests are central here, and the focus on them is what distinguishes this tag from “War”.</td>
  </tr>
+ <tr>
+  <td>Crime</td>
+  <td>Illegal activity is a key theme.</td>
+ </tr>
 </table>
 
 ---
