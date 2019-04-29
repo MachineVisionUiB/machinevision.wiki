@@ -125,11 +125,39 @@
   <td></td>
  </tr>
  <tr>
-  <td></td>
+  <td>Robots/cyborgs</td>
   <td></td>
  </tr>
  <tr>
+  <td>Sex</td>
   <td></td>
+ </tr>
+ <tr>
+  <td>Social media</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Society</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Speculative</td>
+  <td>Could happen/have happened. Conjecture.</td>
+ </tr>
+ <tr>
+  <td>Surveillance</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Suspense</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Taxonomies</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Utopian</td>
   <td></td>
  </tr>
  <tr>
