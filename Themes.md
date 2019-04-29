@@ -129,6 +129,10 @@
   <td></td>
  </tr>
  <tr>
+  <td>Romantic relationship</td>
+  <td></td>
+ </tr>
+ <tr>
   <td>Sex</td>
   <td></td>
  </tr>
