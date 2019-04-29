@@ -1,7 +1,8 @@
+### How to use these categories:
 * **Technologies used:** Technical descriptions of the kinds of machine vision actually used in this work. Does not include *descriptions* of machine vision technologies.
 * **Technologies referenced:** Machine vision technologies described or represented or mentioned but not necessarily implemented in the work.
 
-**Current taxonomy**
+### Current taxonomy
 <table>
  <tr>
   <th>Technology</th>
