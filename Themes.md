@@ -1,8 +1,8 @@
-**When to tag something as a theme?**
+### When to tag something as a theme?
 * It is foregrounded. 
 * If writing a review about the work, the discussion of the theme would take a full paragraph. 
 
-**Current taxonomy**
+### Current taxonomy
 <table>
  <tr>
   <th>Theme</th>
