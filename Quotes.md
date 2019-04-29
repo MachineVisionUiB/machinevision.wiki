@@ -1,4 +1,5 @@
-Use quotes that clearly show the machine vision relevance of the work.
+* Use quotes that clearly show the machine vision relevance of the work.
+* Use quotation marks.
 
 ---
 
