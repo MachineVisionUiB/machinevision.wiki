@@ -37,51 +37,91 @@
   <td>Illegal activity is a key theme.</td>
  </tr>
  <tr>
-  <td></td>
-  <td></td>
- </tr>
- <tr>
-  <td></td>
+  <td>Critical</td>
   <td></td>
  </tr>
  <tr>
-  <td></td>
+  <td>Dystopian</td>
+  <td>Set in or about an imagined state or society in which there is great suffering or injustice, typically one that is totalitarian or post-apocalyptic.</td>
+ </tr>
+ <tr>
+  <td>Economy</td>
   <td></td>
  </tr>
  <tr>
-  <td></td>
+  <td>Empathy</td>
+  <td>The ability to understand and share the feelings of another is a key theme, e.g. _Bladerunner_ or _Nier: Automata_. Does not include the player’s or viewer’s empathy for characters unless this is an explicit theme of the fiction or narrative, as for instance in _Echo_.</td>
+ </tr>
+ <tr>
+  <td>Family</td>
+  <td>Family relationships and the familial tie itself. Can include nuclear family (parents, children), extended family (grandparents, cousins), and even more distant relatives if kinship is important. Could include DNA used to map families. Is not limited to humans, however, our understanding here builds on the human concepts of family, e.g. a group of non-related individuals who refer to themselves as a family (as in the fan fiction trope "chosen family").</td>
+ </tr>
+ <tr>
+  <td>Free will</td>
   <td></td>
  </tr>
  <tr>
-  <td></td>
+  <td>Future</td>
+  <td>Is set in the future.</td>
+ </tr>
+ <tr>
+  <td>Gender</td>
+  <td>Explicitly addressing gender issues, e.g. gender (in)equality, gender identity or gender presentation. Does not works where gender is simply present without being problematised or presented as an important theme in the work itself. Highly sexualised appearance alone is about the protagonist, and should not be tagged in themes, unless it is clearly also a theme.</td>
+ </tr>
+ <tr>
+  <td>Grief</td>
+  <td>Emotional responses to loss.</td>
+ </tr>
+ <tr>
+  <td>Hacking</td>
   <td></td>
  </tr>
  <tr>
-  <td></td>
-  <td></td>
- </tr>
- <tr>
-  <td></td>
+  <td>Historical</td>
   <td></td>
  </tr>
  <tr>
-  <td></td>
-  <td></td>
- </tr>
- <tr>
-  <td></td>
+  <td>Horror</td>
   <td></td>
  </tr>
  <tr>
-  <td></td>
-  <td></td>
- </tr>
- <tr>
-  <td></td>
+  <td>Identity</td>
   <td></td>
  </tr>
  <tr>
+  <td>Inequality</td>
   <td></td>
+ </tr>
+ <tr>
+  <td>Labour</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Machine consciousness</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Mystery</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Nature</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Nudity</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Playful</td>
+  <td>Can be funny, silly, fun, joyful, whimsical. Not primarily goal-oriented, e.g. _Just Dance_ or _Snapchat_.</td>
+ </tr>
+ <tr>
+  <td>Race</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Realism</td>
   <td></td>
  </tr>
  <tr>
