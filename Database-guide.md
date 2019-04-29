@@ -14,5 +14,4 @@ This is a guide on how to enter works in the database. Go [home](https://github.
 * [Sentiment](https://github.com/jilltxt/machinevision/wiki/Sentiment)
 * [Presence](https://github.com/jilltxt/machinevision/wiki/Presence)
 * [Quotes](https://github.com/jilltxt/machinevision/wiki/Quotes)
-* [Screenshot](https://github.com/jilltxt/machinevision/wiki/Screenshot)
-* [Multimedia](https://github.com/jilltxt/machinevision/wiki/Multimedia)
+* [Screenshot and multimedia](https://github.com/jilltxt/machinevision/wiki/Screenshot-and-multimedia)
