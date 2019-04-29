@@ -1,7 +1,8 @@
 **Who to enter?**
-* Films: Director
-* TV shows: Showrunner
 * Art groups: Stability dictates whether to list group name or individuals
+* Films: Director
+* Games: Developer
+* TV shows: Showrunner
 
 ---
 
