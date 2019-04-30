@@ -78,19 +78,19 @@
  </tr>
  <tr>
   <td>Historical</td>
-  <td></td>
+  <td>Set in the historical past.</td>
  </tr>
  <tr>
   <td>Horror</td>
-  <td></td>
+  <td>Works that evoke fear, repulsion, disgust, terror and/or works that have elements of the grotesque, eerie, monstrous.</td>
  </tr>
  <tr>
   <td>Identity</td>
-  <td></td>
+  <td>Reflect upon or question the relationship between the body and the digital representation of an individual, and/or the defining characteristics of an individual.</td>
  </tr>
  <tr>
   <td>Inequality</td>
-  <td></td>
+  <td>Reflect upon or question structural differences in power, social status or resources. Can include gender inequality, racial inequality.</td>
  </tr>
  <tr>
   <td>Labour</td>
