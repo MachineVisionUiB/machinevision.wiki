@@ -1,6 +1,8 @@
 ### When to tag something as a theme?
 * It is foregrounded. 
-* If writing a review about the work, the discussion of the theme would take a full paragraph. 
+* If writing a review about the work, the discussion of the theme would take a full paragraph.
+* If not otherwise specified, the tags are not necessarily limited to human society.
+* Note: If unsure, start the definition with "Works that reflect upon or question..." and finish with "... is a key theme in the work." 
 
 ### Current taxonomy
 <table>
@@ -26,11 +28,15 @@
  </tr>
  <tr>
   <td>Companionship</td>
-  <td>Fellowship or friendship. Is not limited to humans.</td>
+  <td>Fellowship or friendship.</td>
  </tr>
  <tr>
   <td>Conflict</td>
   <td>Between two or more opposed sides or groups with different interests, often with political or ideological basis. The opposing interests are central here, and the focus on them is what distinguishes this tag from “War”.</td>
+ </tr>
+ <tr>
+  <td>Consciousness</td>
+  <td>The awareness by a mind of itself and the world.</td>
  </tr>
  <tr>
   <td>Crime</td>
@@ -82,31 +88,23 @@
  </tr>
  <tr>
   <td>Horror</td>
-  <td>Works that evoke fear, repulsion, disgust, terror and/or works that have elements of the grotesque, eerie, monstrous.</td>
+  <td>Evoke fear, repulsion, disgust, terror and/or works that have elements of the grotesque, eerie, monstrous.</td>
  </tr>
  <tr>
   <td>Identity</td>
-  <td>Reflect upon or question the relationship between the body and the digital representation of an individual, and/or the defining characteristics of an individual.</td>
+  <td>The relationship between the body and the digital representation of an individual, and/or the defining characteristics of an individual.</td>
  </tr>
  <tr>
   <td>Inequality</td>
-  <td>Reflect upon or question structural differences in power, social status or resources. Can include gender inequality, racial inequality.</td>
+  <td>Structural differences in power, social status or resources. Can include gender inequality, racial inequality.</td>
  </tr>
  <tr>
   <td>Labour</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Machine consciousness</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Mystery</td>
-  <td></td>
+  <td>The production of value through paid or unpaid work in a capitalist system.</td>
  </tr>
  <tr>
   <td>Nature</td>
-  <td></td>
+  <td>Organic life and natural phenomena, e.g. volcanos, waterfalls, forests, wildlife, meadows etc. Can include terraforming or extraterrestrial spaces.</td>
  </tr>
  <tr>
   <td>Nudity</td>
@@ -130,7 +128,7 @@
  </tr>
  <tr>
   <td>Romantic relationship</td>
-  <td></td>
+  <td>Intimate relationships involving desire, love, infatuation, physical and/or emotional attraction.</td>
  </tr>
  <tr>
   <td>Sex</td>
