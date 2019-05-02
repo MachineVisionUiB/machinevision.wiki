@@ -144,7 +144,7 @@
  </tr>
  <tr>
   <td>Surveillance</td>
-  <td>Watch, monitoring, guard kept over a person, place, group. Spying or supervision, often for the purpose of direction or control, superintendence. Includes sousveillance, coveillance.</td>
+  <td>Watch, monitoring, guard kept over a person, place, group. Spying or supervision, often for the purpose of direction or control, superintendence. Includes sousveillance, coveillance, self-surveillance.</td>
  </tr>
  <tr>
   <td>Suspense</td>
