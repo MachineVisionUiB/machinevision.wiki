@@ -16,7 +16,7 @@
  </tr>
  <tr>
   <td>Automation</td>
-  <td>The technology by which a process or procedure is performed with minimal human assistance.</td>
+  <td>The technology by which a process or procedure is performed with minimal human assistance. Includes industrial robots (e.g. Amazon robots), most contemporary domestic robots (e.g. vacuum cleaner robots) and many automatons.</td>
  </tr>
  <tr>
   <td>Biographical</td>
@@ -45,6 +45,10 @@
  <tr>
   <td>Critical</td>
   <td></td>
+ </tr>
+<tr>
+  <td>Cyborg</td>
+  <td>A being with both organic and mechanical/machinic body parts.</td>
  </tr>
  <tr>
   <td>Dystopian</td>
@@ -108,23 +112,19 @@
  </tr>
  <tr>
   <td>Nudity</td>
-  <td></td>
+  <td>The visibility of parts of the physical body that are usually covered is important. Can include naked body parts or whole naked bodies.</td>
  </tr>
  <tr>
   <td>Playful</td>
-  <td>Can be funny, silly, fun, joyful, whimsical. Not primarily goal-oriented, e.g. <i>Just Dance</i> or <i>Snapchat</i>.</td>
+  <td>Can be funny, silly, fun, joyful, whimsical. Not only goal-oriented, e.g. <i>Just Dance</i> or <i>Snapchat</i>.</td>
  </tr>
  <tr>
-  <td>Race</td>
-  <td></td>
+  <td>Race/ethnicity</td>
+  <td>Explicitly addresses racial issues, e.g. racial (in)equality, racism, or identity as key themes. Does not necessarily involve skin colour. Art works dealing with physiognomy as racism and basis for discrimination may fit this tag. Also includes prejudice and discrimination against ethnic groups. Can include non-human or fictional groups, e.g. <i>Captain Marvel</i>, which presents racism again the Skrulls, or <i>Binti</i>, where a fictional African group of people are oppressed by other humans and by aliens. <i>Brave New World</i> would not qualify, though it would be tagged with “inequality” (though it doesn’t include machine vision).</td>
  </tr>
  <tr>
-  <td>Realism</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Robots/cyborgs</td>
-  <td></td>
+  <td>Robot/android</td>
+  <td>A mechanical or bio-mechanical being that has a mobile body that usually bears some relation to human or animal bodies. Sentience is not required for this tag (see “AI”). Does not include automated machines that perform repetitive tasks such as industrial robots used in factories to build cars (see “Automation”). R2D2 in <i>Star Wars</i> would be included. The artwork <i>Jller</i> would be tagged with automaton but not robot, as the “robotic arm” is not independently mobile.</td>
  </tr>
  <tr>
   <td>Romantic relationship</td>
@@ -132,23 +132,19 @@
  </tr>
  <tr>
   <td>Sex</td>
-  <td></td>
+  <td>Sexual intercourse, including masturbation, penetrative sex and other forms of physical intimacy. Often includes arousal. Includes sex toys, pornography. If non-consensual, also tag with “Violence”.</td>
  </tr>
  <tr>
   <td>Social media</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Society</td>
-  <td></td>
+  <td>Websites and applications which enable users to create and share content or to participate in social networking.</td>
  </tr>
  <tr>
   <td>Speculative</td>
-  <td>Could happen/have happened. Conjecture.</td>
+  <td>Emphasis on what could have happened/what could happen, possible scenarios. Can include the improbable or the fairly realistic, and can be imaginative, contrafactual, or fantastic.</td>
  </tr>
  <tr>
   <td>Surveillance</td>
-  <td></td>
+  <td>Watch, monitoring, guard kept over a person, place, group. Spying or supervision, often for the purpose of direction or control, superintendence. Includes sousveillance, coveillance.</td>
  </tr>
  <tr>
   <td>Suspense</td>
