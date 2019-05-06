@@ -2,6 +2,8 @@
 * **Technologies used:** Technical descriptions of the kinds of machine vision actually used in this work. Does not include *descriptions* of machine vision technologies.
 * **Technologies referenced:** Machine vision technologies described or represented or mentioned but not necessarily implemented in the work.
 
+These are cultural definitions for the purpose of our project, we are not attempting to provide technically accurate definitions. We currently don't have a strictly logical division between functions and technologies, and need to discuss whether this is a problem or not.
+
 ### Current taxonomy
 <table>
  <tr>
