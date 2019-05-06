@@ -9,11 +9,11 @@
   <th>Definition</th>
  </tr>
  <tr>
-  <td>360 degree images/video</td>
-  <td></td>
+  <td>AI (General purpose artificial intelligence)</td>
+  <td>Artificial intelligence systems that are capable of performing a broad range of intellectual and cognitive tasks that humans can. A system that can only perform one task, such as facial recognition, video recommendations, conversations with humans, or playing a game, is not general purpose AI, but is likely to use machine learning.</td>
  </tr>
  <tr>
-  <td>AI (General purpose artificial intelligence)</td>
+  <td>Analogue</td>
   <td></td>
  </tr>
  <tr>
@@ -22,19 +22,23 @@
  </tr>
  <tr>
   <td>Biometrics</td>
-  <td></td>
+  <td>Technologies used to identify an individual. Can include retina scans, gait recognition, DNA phenotyping, fingerprint scans.</td>
+ </tr>
+ <tr>
+  <td>Camera</td>
+  <td>Single-purpose, portable camera technologies for creating a visual representation, e.g. camcorders, SLR cameras, cinema cameras. Does not include CCTV or satellites or cameras that are part of other technologies, such as webcams, cameraphones, and does not include cameras that produce non-visual information such as motion tracking.</td>
  </tr>
  <tr>
   <td>Cameraphone</td>
-  <td></td>
+  <td>A camera phone is a mobile phone which is able to capture photographs and often record video using one or more built-in digital cameras.</td>
  </tr>
  <tr>
   <td>Deepfake</td>
-  <td></td>
+  <td>Technologies that use machine learning to generate videos that strongly resemble a specific human being. For our purposes, we include for instance art, satire, spoofs, porn and revenge, but not professional uses of synthetic or virtual actors in Hollywood movies.</td>
  </tr>
  <tr>
   <td>Drones</td>
-  <td></td>
+  <td>Remote controlled or autonomous aerial vehicle with a camera. Does not carry a human operator.</td>
  </tr>
  <tr>
   <td>Emotion recognition</td>
@@ -50,10 +54,6 @@
  </tr>
  <tr>
   <td>Image generation</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Infrared</td>
   <td></td>
  </tr>
  <tr>
@@ -75,6 +75,10 @@
  <tr>
   <td>Neural networks</td>
   <td></td>
+ </tr>
+ <tr>
+  <td>Night vision</td>
+  <td>Technologies designed to register objects, shapes and movements in low light conditions, often enhancing the spectral range, e.g. using infrared, near infrared and ultraviolet. Sources of light such as torches are not included.</td>
  </tr>
  <tr>
   <td>Object recognition</td>
