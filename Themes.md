@@ -19,6 +19,10 @@
   <td>The technology by which a process or procedure is performed with minimal human assistance. Includes industrial robots (e.g. Amazon robots), most contemporary domestic robots (e.g. vacuum cleaner robots) and many automatons.</td>
  </tr>
  <tr>
+  <td>Autonomous vehicles</td>
+  <td>Self-piloting vehicle, including drones, self-driving cars, delivery bots etc.</td>
+ </tr>
+ <tr>
   <td>Biographical</td>
   <td>Both autobiographical and biographical. Works narrating the experiences of an actual person, current, past or fictional.</td>
  </tr>
