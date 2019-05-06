@@ -25,6 +25,10 @@
   <td>Technologies used to identify an individual. Can include retina scans, gait recognition, DNA phenotyping, fingerprint scans.</td>
  </tr>
  <tr>
+  <td>Body scans</td>
+  <td>Any imaging technology that shows parts of the human body that are usually hidden, for instance brain imaging, fMRI, ultrasound, x-ray, or body scans in airport security that show objects under clothing. Includes cameras probes that enter the body. Does not include cameraphone apps for diagnosing melanomas, as the melanoma is not hidden but visible to the naked eye. Would include headbands for meditation that visualise brainwaves, as these are not normally visible.</td>
+ </tr>
+ <tr>
   <td>Camera</td>
   <td>Single-purpose, portable camera technologies for creating a visual representation, e.g. camcorders, SLR cameras, cinema cameras. Does not include CCTV or satellites or cameras that are part of other technologies, such as webcams, cameraphones, and does not include cameras that produce non-visual information such as motion tracking.</td>
  </tr>
@@ -54,27 +58,19 @@
  </tr>
  <tr>
   <td>Image generation</td>
-  <td></td>
+  <td>Synthetic images generated using technologies such as GANs and other neural networks. Does not include animation in general.</td>
  </tr>
  <tr>
   <td>Machine learning</td>
-  <td></td>
+  <td>The capacity of a computer to learn from experience, i.e. to modify its processing on the basis of newly acquired information. Includes neural networks.</td>
  </tr>
  <tr>
-  <td>Medical imaging</td>
-  <td>Any imaging technology that shows the insides of the human body, e.g. brain imaging, fMRI, ultrasound, x-ray.</td>
+  <td>Microscope/telescope</td>
+  <td>Any kind of technology that allows us to see objects that are too small or too far away to be clearly viewed with the naked human eye. Can include rifle scopes if the zoom is quite strong.</td>
  </tr>
  <tr>
-  <td>Microscope</td>
-  <td>Any kind of technology that allows us to see objects that are too small to be clearly viewed with the naked human eye.</td>
- </tr>
- <tr>
-  <td>Motion tracking</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Neural networks</td>
-  <td></td>
+  <td>Motion capture</td>
+  <td>Technologies that register movements. Does not include GPS locations and other remote tracking.</td>
  </tr>
  <tr>
   <td>Night vision</td>
@@ -82,35 +78,31 @@
  </tr>
  <tr>
   <td>Object recognition</td>
-  <td></td>
+  <td>Automated identification of an object using visual data. For our purposes, we do not include facial recognition, which has a separate tag. A fingerprint would be tagged with "Biometrics", but not "Object Recognition", despite the purely technical level being similar.</td>
  </tr>
  <tr>
   <td>Optical implant</td>
-  <td>An implant of some sort has been inserted into peoples' eyes, usually providing enhanced vision, augmented reality displays or recording of all that is seen.</td>
+  <td>An implant of some sort has been inserted into peoples' eyes, or is a prosthesis, usually providing enhanced vision, augmented reality displays or recordings of all that is seen. It must function as a body part. Retina implants for the blind, bionic eyes, and Neil Harbisson’s cyborg “antenna” would be included. Standard eyewear (with glass or plastic lenses but no mechanical or digital parts) do not count.</td>
  </tr>
  <tr>
   <td>Satellite images</td>
-  <td></td>
+  <td>Images collected by a satellite. Includes Google Earth and many others.</td>
  </tr>
  <tr>
   <td>StreetView</td>
-  <td></td>
+  <td>Google StreetView’s 360 images of the real world that are stitched together to allow movement between photographed spots. Includes works that reference very similar technologies but don’t mention Google.</td>
  </tr>
  <tr>
-  <td>Surveillance cameras</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Video/photography technologies not possible at time of work</td>
-  <td></td>
+  <td>Surveillance camera</td>
+  <td>CCTV, IP cameras, home surveillance cameras, baby monitors.</td>
  </tr>
  <tr>
   <td>Virtual reality</td>
-  <td></td>
+  <td>Virtual reality (VR) is an experience taking place within a computer generated reality of immersive environments can be similar to or completely different from the real world. Applications of virtual reality can include entertainment (i.e. gaming) and educational purposes (i.e. medical or military training).</td>
  </tr>
  <tr>
   <td>Webcams</td>
-  <td></td>
+  <td>A webcam is a video camera that feeds or streams its image in real time to or through a computer to a computer network. Not specifically used for surveillance.</td>
  </tr>
 </table>
 
