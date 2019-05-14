@@ -9,11 +9,11 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
  </tr>
  <tr>
   <td>Alien</td>
-  <td></td>
+  <td>Of a foreign nature or character; strange, unfamiliar, different.</td>
  </tr>
  <tr>
   <td>Dangerous</td>
-  <td></td>
+  <td>Fraught with danger or risk; causing or occasioning danger; perilous, hazardous, risky, unsafe.</td>
  </tr>
  <tr>
   <td>Exciting</td>
@@ -21,15 +21,15 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
  </tr>
  <tr>
   <td>Flawed</td>
-  <td></td>
+  <td>Unintelligent, fails to perform as expected, not reliable, stupid, inaccurate.</td>
  </tr>
  <tr>
   <td>Helpful</td>
-  <td></td>
+  <td>Useful, beneficial.</td>
  </tr>
  <tr>
   <td>Hostile</td>
-  <td></td>
+  <td>Threatening and/or aggressive.</td>
  </tr>
  <tr>
   <td>Intimate</td>
@@ -45,11 +45,11 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
  </tr>
  <tr>
   <td>Neutral</td>
-  <td></td>
+  <td>Unbiased, impartial, not taking sides.</td>
  </tr>
  <tr>
   <td>Oppressive</td>
-  <td></td>
+  <td>Machine vision is used to exert power over and control populations or groups or people.</td>
  </tr>
  <tr>
   <td>Overwhelming</td>
@@ -57,7 +57,7 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
  </tr>
  <tr>
   <td>Intimate</td>
-  <td></td>
+  <td>Closely personal, familiar, physical and/or emotional nearness.</td>
  </tr>
  <tr>
   <td>Revealing</td>
