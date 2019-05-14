@@ -1,27 +1,69 @@
 ### How to tag for sentiment?
 Consider how the machine vision is portrayed in the work. What is (are) the dominant attitude(s) towards the machine vision as shown in the work? 
-* If multiple perspectives on machine vision are available in one work, tag all + "Mixed".
 
 ### Current taxonomy
-* Alien
-* Ambiguous
-* Dangerous
-* Dumb
-* Exciting
-* Futuristic (i.e. not yet technically possible at time work was created)
-* Helpful
-* Hidden
-* Hostile
-* Inaccurate
-* Intelligent
-* Intimate
-* Neutral
-* Oppressive
-* Overwhelming
-* Revealing
-* Threatening
-* Uncanny
-* Unremarkable
+<table>
+ <tr>
+  <th>Sentiment</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <td>Alien</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Dangerous</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Exciting</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Flawed</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Helpful</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Hostile</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Intimate</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Intrusive</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Mixed</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Neutral</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Oppressive</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Overwhelming</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Intimate</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Revealing</td>
+  <td></td>
+ </tr>
+</table>
 
 ---
 
