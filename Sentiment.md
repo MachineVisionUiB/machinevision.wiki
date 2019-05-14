@@ -1,6 +1,6 @@
 ### How to tag for sentiment?
 Consider how the machine vision is portrayed in the work. What is (are) the dominant attitude(s) towards the machine vision as shown in the work? 
-* If multiple perspectives on machine vision are available in one work, tag all.
+* If multiple perspectives on machine vision are available in one work, tag all + "Mixed".
 
 ### Current taxonomy
 * Alien
