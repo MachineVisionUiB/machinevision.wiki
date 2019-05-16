@@ -17,11 +17,15 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
  </tr>
  <tr>
   <td>Exciting</td>
-  <td></td>
+  <td>A positive, enthusiastic attitude.</td>
  </tr>
  <tr>
   <td>Flawed</td>
   <td>Unintelligent, fails to perform as expected, not reliable, stupid, inaccurate.</td>
+ </tr>
+ <tr>
+  <td>Fun</td>
+  <td>Lighthearted, amusing, entertaining.</td>
  </tr>
  <tr>
   <td>Helpful</td>
@@ -33,15 +37,19 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
  </tr>
  <tr>
   <td>Intimate</td>
-  <td></td>
+  <td>Closely personal, familiar, physical and/or emotional nearness.</td>
  </tr>
  <tr>
   <td>Intrusive</td>
-  <td></td>
+  <td>Too close, uncomfortable, crossing boundaries, can be about invading privacy (both data and body).</td>
+ </tr>
+ <tr>
+  <td>Misleading</td>
+  <td>Gives false information, deceives.</td>
  </tr>
  <tr>
   <td>Mixed</td>
-  <td></td>
+  <td>Several strong opposing sentiments towards machine vision in the work. Tag the specific sentiments as well as “Mixed”.</td>
  </tr>
  <tr>
   <td>Neutral</td>
@@ -53,15 +61,11 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
  </tr>
  <tr>
   <td>Overwhelming</td>
-  <td></td>
+  <td>Sensory/information overload, too much, inability to process.</td>
  </tr>
  <tr>
-  <td>Intimate</td>
-  <td>Closely personal, familiar, physical and/or emotional nearness.</td>
- </tr>
- <tr>
-  <td>Revealing</td>
-  <td></td>
+  <td>Subversive</td>
+  <td>Revealing and/or undermining power structures, dominant systems or institutions. Often includes activists, hackers.</td>
  </tr>
 </table>
 
