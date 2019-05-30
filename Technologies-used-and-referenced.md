@@ -16,11 +16,11 @@ These are cultural definitions for the purpose of our project, we are not attemp
  </tr>
  <tr>
   <td>Analogue</td>
-  <td></td>
+  <td>Analogue visual technology is used. Examples include daguerrotypes, polaroids, etc. Example: Shutter.</td>
  </tr>
  <tr>
   <td>Augmented reality</td>
-  <td></td>
+  <td>A technology that superimposes a computer-generated image on a user's view of the real world, thus providing a composite view (WIkipedia definition). Does not include the interface of a game that is visible to the player, but for technologies referenced, can include AR as experienced by an avatar in a game, if the avatar recognises the AR. AR is a technology used in Pokemon Go. ***NB: tricky in games, revisit.***</td>
  </tr>
  <tr>
   <td>Biometrics</td>
