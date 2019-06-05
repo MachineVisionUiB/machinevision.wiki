@@ -119,6 +119,10 @@
   <td>The visibility of parts of the physical body that are usually covered is important. Can include naked body parts or whole naked bodies.</td>
  </tr>
  <tr>
+  <td>Physical violence</td>
+  <td>Physical aggression that causes bodily harm, non-biological bodies included. Consensual BDSM is not in itself violence.</td>
+ </tr>
+ <tr>
   <td>Playful</td>
   <td>Can be funny, silly, fun, joyful, whimsical. Not only goal-oriented, e.g. <i>Just Dance</i> or <i>Snapchat</i>.</td>
  </tr>
@@ -153,10 +157,6 @@
  <tr>
   <td>Utopian</td>
   <td>Set in or about an imagined community or society that possesses highly desirable or nearly perfect qualities for its citizens.</td>
- </tr>
- <tr>
-  <td>Physical violence</td>
-  <td>Physical aggression that causes bodily harm, non-biological bodies included. Consensual BDSM is not in itself violence.</td>
  </tr>
  <tr>
   <td>War</td>
