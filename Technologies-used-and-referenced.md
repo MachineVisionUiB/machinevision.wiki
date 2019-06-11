@@ -13,7 +13,7 @@ These are cultural definitions for the purpose of our project, we are not attemp
   <th>Definition</th>
  </tr>
  <tr>
-  <td>AI (General purpose artificial intelligence)</td>
+  <td>AI: General purpose artificial intelligence</td>
   <td>Artificial intelligence systems that are capable of performing a broad range of intellectual and cognitive tasks that humans can. A system that can only perform one task, such as facial recognition, video recommendations, conversations with humans, or playing a game, is not general purpose AI, but is likely to use machine learning.</td>
  </tr>
  <tr>
@@ -21,7 +21,7 @@ These are cultural definitions for the purpose of our project, we are not attemp
   <td>Analogue visual technology is used. Examples include daguerrotypes, polaroids, e.g. as in <i>Shutter</i>.</td>
  </tr>
  <tr>
-  <td>Augmented reality (revisit)</td>
+  <td>Augmented reality <b><u>(REVISIT)</u></b></td>
   <td>A technology that superimposes a computer-generated image on a user's view of the real world, thus providing a composite view (Wikipedia definition). Does not include the interface of a game that is visible to the player, but for technologies referenced, can include AR as experienced by an avatar in a game, if the avatar recognises the AR. AR is a technology used in Pokemon Go.</td>
  </tr>
  <tr>
@@ -41,7 +41,7 @@ These are cultural definitions for the purpose of our project, we are not attemp
   <td>A camera phone is a mobile phone which is able to capture photographs and often record video using one or more built-in digital cameras (Wikipedia definition).</td>
  </tr>
  <tr>
-  <td>Deepfake (revisit)</td>
+  <td>Deepfake <b><u>(REVISIT)</u></b></td>
   <td>Technologies that use machine learning to generate videos that strongly resemble a specific human being. For our purposes, we include for instance art, satire, spoofs, porn and revenge, but not professional uses of synthetic or virtual actors in Hollywood movies.</td>
  </tr>
  <tr>
@@ -61,7 +61,7 @@ These are cultural definitions for the purpose of our project, we are not attemp
   <td>Applying filters to an image to enhance or remove certain aspects, e.g. Instagram filters, beautifying filters, selfie lenses.</td>
  </tr>
  <tr>
-  <td>Image generation (revisit)</td>
+  <td>Image generation <b><u>(REVISIT)</u></b></td>
   <td>Synthetic images generated using technologies such as GANs and other neural networks. Does not include animation in general.</td>
  </tr>
  <tr>
