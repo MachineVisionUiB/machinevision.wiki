@@ -6,6 +6,3 @@ _[Surveillance Kanshisha Wikipedia](https://en.wikipedia.org/wiki/Surveillance_K
 
 ### If free-writing:
 * Try to show how machine vision is relevant
-
----
-Go back to the [database guide](https://github.com/jilltxt/machinevision/wiki/Database-guide) home page.
