@@ -6,10 +6,9 @@ If the user is a character, type User and select that option in the autocomplete
 * Customizable
 If all possible creatures are human, you can choose “customizable human”.  
 * Marginalized
-* Race/ethnicity
 <table>
  <tr>
-  <th>Character feature</th>
+  <th>Race/ethnicity</th>
   <th>Description</th>
  </tr>
  <tr>
@@ -17,10 +16,9 @@ If all possible creatures are human, you can choose “customizable human”.
   <td>Text</td>
  </tr>
 </table>
-* Gender
 <table>
  <tr>
-  <th>Character feature</th>
+  <th>Gender</th>
   <th>Description</th>
  </tr>
  <tr>
@@ -28,10 +26,9 @@ If all possible creatures are human, you can choose “customizable human”.
   <td>Text</td>
  </tr>
 </table>
-* Species
 <table>
  <tr>
-  <th>Character feature</th>
+  <th>Species</th>
   <th>Description</th>
  </tr>
  <tr>
@@ -39,10 +36,9 @@ If all possible creatures are human, you can choose “customizable human”.
   <td>Text</td>
  </tr>
 </table>
-* Age
 <table>
  <tr>
-  <th>Character feature</th>
+  <th>Age</th>
   <th>Description</th>
  </tr>
  <tr>
