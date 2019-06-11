@@ -4,6 +4,8 @@
 
 These are cultural definitions for the purpose of our project, we are not attempting to provide technically accurate definitions. We currently don't have a strictly logical division between functions and technologies, and need to discuss whether this is a problem or not.
 
+---
+
 ### Current taxonomy
 <table>
  <tr>
@@ -107,7 +109,3 @@ These are cultural definitions for the purpose of our project, we are not attemp
   <td>A webcam is a video camera that feeds or streams its image in real time to or through a computer to a computer network. Not specifically used for surveillance.</td>
  </tr>
 </table>
-
----
-
-Go back to the [database guide](https://github.com/jilltxt/machinevision/wiki/Database-guide) home page.
