@@ -1,0 +1,20 @@
+* Title: Title of work + space + parenthesis with the machine vision technology (corresponding to our current taxonomy of technologies)
+Overall description 
+* Brief description: Please give a 1-2 sentence description of the situation machine vision is used in. 
+* Multimedia: 
+* Quotes: 
+* Which machine vision technologies are involved in this situation:
+* General attitude towards machine vision: This is the attitude towards the machine vision as implied by or supported by the work itself, if applicable.
+Operator of the machine vision
+* What characterizes the operator(s) of the machine vision technology in this situation? 
+* Which character(s) operate(s) the machine vision in this situation?  Please type the name of a character that has already been created, or create a node for the character if not already created.
+* Operator feels that the machine vision is: 
+Viewed by machine vision: 
+* Who is viewed by the machine vision in this situation? 
+* Which character(s) are viewed by the machine vision in this situation? 
+* Viewed person feels that machine vision is 
+Who owns/developed the technology 
+Processes: What is the machine vision doing?
+* What is the machine vision doing in this specific situation? 
+* How does the machine vision function in a larger (societal/institutional/interpersonal) context 
+* Relationships humans/machine vision
