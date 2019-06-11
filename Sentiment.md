@@ -1,6 +1,8 @@
 ### How to tag for sentiment?
 Consider how the machine vision is portrayed in the work. What is (are) the dominant attitude(s) towards the machine vision as shown in the work? 
 
+---
+
 ### Current taxonomy
 <table>
  <tr>
@@ -68,7 +70,3 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
   <td>Revealing and/or undermining power structures, dominant systems or institutions. Often includes activists, hackers.</td>
  </tr>
 </table>
-
----
-
-Go back to the [database guide](https://github.com/jilltxt/machinevision/wiki/Database-guide) home page.
