@@ -8,7 +8,7 @@ This is a guide on how to enter works in the database. Go [home](https://github.
 * [Description](https://github.com/jilltxt/machinevision/wiki/Description)
 * [Themes](https://github.com/jilltxt/machinevision/wiki/Themes) (missing definitions)
 * [Technologies used and referenced](https://github.com/jilltxt/machinevision/wiki/Technologies-used-and-referenced)
-* [Character](https://github.com/jilltxt/machinevision/wiki/Character)
+* [Character](https://github.com/jilltxt/machinevision/wiki/Character) (missing definitions)
 * [Sentiment](https://github.com/jilltxt/machinevision/wiki/Sentiment)
 * [Situation](https://github.com/jilltxt/machinevision/wiki/Situation) (missing definitions)
 * [Quotes](https://github.com/jilltxt/machinevision/wiki/Quotes)
