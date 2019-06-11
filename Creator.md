@@ -3,7 +3,3 @@
 * Films: Director
 * Games: Developer
 * TV shows: Showrunner
-
----
-
-Go back to the [database guide](https://github.com/jilltxt/machinevision/wiki/Database-guide) home page.
