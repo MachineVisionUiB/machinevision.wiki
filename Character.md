@@ -1,5 +1,6 @@
 ### How to tag characters:
-If the user is a character, type User and select that option in the autocomplete. If you instead want to refer to a fictional character, create a node for the character, then return to this form, start typing the character's name in this field and it will autocomplete and link up.
+* If the user is a character, type User and select that option in the autocomplete. If you instead want to refer to a fictional character, create a node for the character, then return to the form, start typing the character's name in this field and it will autocomplete and link up.
+* If a tag doesn't apply, leave it blank.
 
 ### Current taxonomy:
 * Name:
