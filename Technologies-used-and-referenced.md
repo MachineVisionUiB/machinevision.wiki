@@ -18,11 +18,11 @@ These are cultural definitions for the purpose of our project, we are not attemp
  </tr>
  <tr>
   <td>Analogue</td>
-  <td>Analogue visual technology is used. Examples include daguerrotypes, polaroids, etc. Example: Shutter.</td>
+  <td>Analogue visual technology is used. Examples include daguerrotypes, polaroids, e.g. as in <i>Shutter</i>.</td>
  </tr>
  <tr>
-  <td>Augmented reality</td>
-  <td>A technology that superimposes a computer-generated image on a user's view of the real world, thus providing a composite view (WIkipedia definition). Does not include the interface of a game that is visible to the player, but for technologies referenced, can include AR as experienced by an avatar in a game, if the avatar recognises the AR. AR is a technology used in Pokemon Go. ***NB: tricky in games, revisit.***</td>
+  <td>Augmented reality (revisit)</td>
+  <td>A technology that superimposes a computer-generated image on a user's view of the real world, thus providing a composite view (Wikipedia definition). Does not include the interface of a game that is visible to the player, but for technologies referenced, can include AR as experienced by an avatar in a game, if the avatar recognises the AR. AR is a technology used in Pokemon Go.</td>
  </tr>
  <tr>
   <td>Biometrics</td>
@@ -37,11 +37,11 @@ These are cultural definitions for the purpose of our project, we are not attemp
   <td>Single-purpose, portable camera technologies for creating a visual representation, e.g. camcorders, SLR cameras, cinema cameras. Does not include CCTV or satellites or cameras that are part of other technologies, such as webcams, cameraphones, and does not include cameras that produce non-visual information such as motion tracking.</td>
  </tr>
  <tr>
-  <td>Cameraphone</td>
-  <td>A camera phone is a mobile phone which is able to capture photographs and often record video using one or more built-in digital cameras.</td>
+  <td>Camera phone</td>
+  <td>A camera phone is a mobile phone which is able to capture photographs and often record video using one or more built-in digital cameras (Wikipedia definition).</td>
  </tr>
  <tr>
-  <td>Deepfake</td>
+  <td>Deepfake (revisit)</td>
   <td>Technologies that use machine learning to generate videos that strongly resemble a specific human being. For our purposes, we include for instance art, satire, spoofs, porn and revenge, but not professional uses of synthetic or virtual actors in Hollywood movies.</td>
  </tr>
  <tr>
@@ -61,7 +61,7 @@ These are cultural definitions for the purpose of our project, we are not attemp
   <td>Applying filters to an image to enhance or remove certain aspects, e.g. Instagram filters, beautifying filters, selfie lenses.</td>
  </tr>
  <tr>
-  <td>Image generation</td>
+  <td>Image generation (revisit)</td>
   <td>Synthetic images generated using technologies such as GANs and other neural networks. Does not include animation in general.</td>
  </tr>
  <tr>
@@ -69,11 +69,11 @@ These are cultural definitions for the purpose of our project, we are not attemp
   <td>The capacity of a computer to learn from experience, i.e. to modify its processing on the basis of newly acquired information. Includes neural networks.</td>
  </tr>
  <tr>
-  <td>Microscope/telescope</td>
+  <td>Microscope/Telescope</td>
   <td>Any kind of technology that allows us to see objects that are too small or too far away to be clearly viewed with the naked human eye. Can include rifle scopes if the zoom is quite strong.</td>
  </tr>
  <tr>
-  <td>Motion capture</td>
+  <td>Motion tracking</td>
   <td>Technologies that register movements. Does not include GPS locations and other remote tracking.</td>
  </tr>
  <tr>
@@ -102,10 +102,10 @@ These are cultural definitions for the purpose of our project, we are not attemp
  </tr>
  <tr>
   <td>Virtual reality</td>
-  <td>Virtual reality (VR) is an experience taking place within a computer generated reality of immersive environments can be similar to or completely different from the real world. Applications of virtual reality can include entertainment (i.e. gaming) and educational purposes (i.e. medical or military training).</td>
+  <td>Virtual reality (VR) is an experience taking place within a computer generated reality of immersive environments can be similar to or completely different from the real world. Applications of virtual reality can include entertainment, i.e. gaming, and educational purposes, i.e. medical or military training (Wikipedia definition).</td>
  </tr>
  <tr>
   <td>Webcams</td>
-  <td>A webcam is a video camera that feeds or streams its image in real time to or through a computer to a computer network. Not specifically used for surveillance.</td>
+  <td>A webcam is a video camera that feeds or streams its image in real time to or through a computer to a computer network (Wikipedia definition). Not specifically used for surveillance.</td>
  </tr>
 </table>
