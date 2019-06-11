@@ -3,9 +3,8 @@ If the user is a character, type User and select that option in the autocomplete
 
 ### Create character:
 * Name
-* Customizable
-If all possible creatures are human, you can choose “customizable human”.  
-* Marginalized
+* Customizable: If all possible creatures are human, you can choose “customizable human”.  
+* Marginalized: 
 <table>
  <tr>
   <th>Race/ethnicity</th>
