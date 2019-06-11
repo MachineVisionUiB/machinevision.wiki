@@ -117,7 +117,7 @@
   <td>The production of value through paid or unpaid work in a capitalist system.</td>
  </tr>
  <tr>
-  <td>Mystery</td>
+  <td>Mystery (listed as delete)</td>
   <td></td>
  </tr>
  <tr>
