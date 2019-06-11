@@ -14,11 +14,11 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
   <td>Of a foreign nature or character; strange, unfamiliar, different.</td>
  </tr>
  <tr>
-  <td>Dangerous</td>
+  <td>Dangerous <b><u>(REVISIT)</u></b></td>
   <td>Fraught with danger or risk; causing or occasioning danger; perilous, hazardous, risky, unsafe.</td>
  </tr>
  <tr>
-  <td>Exciting</td>
+  <td>Exciting <b><u>(REVISIT)</u></b></td>
   <td>A positive, enthusiastic attitude.</td>
  </tr>
  <tr>
@@ -54,7 +54,7 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
   <td>Several strong opposing sentiments towards machine vision in the work. Tag the specific sentiments as well as “Mixed”.</td>
  </tr>
  <tr>
-  <td>Neutral</td>
+  <td>Neutral <b><u>(REVISIT)</u></b></td>
   <td>Unbiased, impartial, not taking sides.</td>
  </tr>
  <tr>
