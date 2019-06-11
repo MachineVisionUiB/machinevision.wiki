@@ -5,6 +5,7 @@ If the user is a character, type User and select that option in the autocomplete
 * Name
 * Customizable: If all possible creatures are human, you can choose “customizable human”.  
 * Marginalized: 
+* Optional notes: These notes are only visible to users who are logged into the database.
 <table>
  <tr>
   <th>Race/ethnicity</th>
@@ -12,15 +13,11 @@ If the user is a character, type User and select that option in the autocomplete
  </tr>
  <tr>
   <td>Black</td>
-  <td>Text</td>
- </tr>
- <tr>
-  <td>Cyborg</td>
-  <td>Text</td>
+  <td></td>
  </tr>
  <tr>
   <td>Immigrant</td>
-  <td>Text</td>
+  <td></td>
  </tr>
  <tr>
   <td>Indigenous</td>
@@ -28,11 +25,11 @@ If the user is a character, type User and select that option in the autocomplete
  </tr>
  <tr>
   <td>Not specified</td>
-  <td>Text</td>
+  <td></td>
  </tr>
  <tr>
   <td>Person of colour</td>
-  <td>Text</td>
+  <td></td>
  </tr>
  <tr>
   <td>White</td>
@@ -46,7 +43,7 @@ If the user is a character, type User and select that option in the autocomplete
  </tr>
  <tr>
   <td>Female</td>
-  <td>Presents as female. </td>
+  <td>Presents as female.</td>
  </tr>
  <tr>
   <td>Male</td>
@@ -109,10 +106,102 @@ If the user is a character, type User and select that option in the autocomplete
   <td>Senior member of society. Would often be represented as retired or having physical characteristics of age, such as grey hair, failing body etc.</td>
  </tr>
 </table>
-
-* Agency
-* Attitude to machine vision
-* Optional notes
+<table>
+ <tr>
+  <th>Agency</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <td>- None -</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>n/a</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Agency decreased by machine vision</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Agency not changed by machine vision</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Agency increased by machine vision</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>It's complicated</td>
+  <td></td>
+ </tr>
+</table>
+<table>
+ <tr>
+  <th>Attitude to machine vision</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <td>Alien</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Dangerous</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Exciting (revisit)</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Flawed</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Fun</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Helpful</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Hostile</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Intimate</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Intrusive</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Misleading</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Mixed</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Neutral</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Oppressive</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Overwhelming</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Subversive </td>
+  <td></td>
+ </tr>
+</table>
 
 ---
 
