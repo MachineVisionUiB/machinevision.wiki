@@ -3,16 +3,10 @@ If the user is a character, type User and select that option in the autocomplete
 
 ### Create character:
 * Name
-* Customizable 
+* Customizable
+If all possible creatures are human, you can choose “customizable human”.  
 * Marginalized
 * Race/ethnicity
-* Gender
-* Species
-* Age
-* Agency
-* Attitude to machine vision
-* Optional notes
-
 <table>
  <tr>
   <th>Character feature</th>
@@ -23,6 +17,43 @@ If the user is a character, type User and select that option in the autocomplete
   <td>Text</td>
  </tr>
 </table>
+* Gender
+<table>
+ <tr>
+  <th>Character feature</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <td>Text</td>
+  <td>Text</td>
+ </tr>
+</table>
+* Species
+<table>
+ <tr>
+  <th>Character feature</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <td>Text</td>
+  <td>Text</td>
+ </tr>
+</table>
+* Age
+<table>
+ <tr>
+  <th>Character feature</th>
+  <th>Description</th>
+ </tr>
+ <tr>
+  <td>Text</td>
+  <td>Text</td>
+ </tr>
+</table>
+* Agency
+* Attitude to machine vision
+* Optional notes
+
 ---
 
 Go back to the [database guide](https://github.com/jilltxt/machinevision/wiki/Database-guide) home page.
