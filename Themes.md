@@ -17,6 +17,10 @@
   <td>Includes machine learning, deep learning, neural networks, general AI, autonomous AI. Full, general AI is not required.</td>
  </tr>
  <tr>
+  <td>Animals</td>
+  <td></td>
+ </tr>
+ <tr>
   <td>Automation</td>
   <td>The technology by which a process or procedure is performed with minimal human assistance. Includes industrial robots (e.g. Amazon robots), most contemporary domestic robots (e.g. vacuum cleaner robots) and many automatons.</td>
  </tr>
@@ -35,6 +39,10 @@
  <tr>
   <td>Companionship</td>
   <td>Fellowship or friendship.</td>
+ </tr>
+ <tr>
+  <td>Competition</td>
+  <td></td>
  </tr>
  <tr>
   <td>Conflict</td>
@@ -77,10 +85,6 @@
   <td></td>
  </tr>
  <tr>
-  <td>Future</td>
-  <td>Is set in the future.</td>
- </tr>
- <tr>
   <td>Gender</td>
   <td>Explicitly addressing gender issues, e.g. gender (in)equality, gender identity or gender presentation. Does not works where gender is simply present without being problematised or presented as an important theme in the work itself. Highly sexualised appearance alone is about the protagonist, and should not be tagged in themes, unless it is clearly also a theme.</td>
  </tr>
@@ -91,10 +95,6 @@
  <tr>
   <td>Hacking</td>
   <td></td>
- </tr>
- <tr>
-  <td>Historical</td>
-  <td>Set in the historical past.</td>
  </tr>
  <tr>
   <td>Horror</td>
@@ -109,8 +109,16 @@
   <td>Structural differences in power, social status or resources. Can include gender inequality, racial inequality.</td>
  </tr>
  <tr>
+  <td>Intrusive</td>
+  <td></td>
+ </tr>
+ <tr>
   <td>Labour</td>
   <td>The production of value through paid or unpaid work in a capitalist system.</td>
+ </tr>
+ <tr>
+  <td>Mystery</td>
+  <td></td>
  </tr>
  <tr>
   <td>Nature</td>
@@ -129,7 +137,7 @@
   <td>Can be funny, silly, fun, joyful, whimsical. Not only goal-oriented, e.g. <i>Just Dance</i> or <i>Snapchat</i>.</td>
  </tr>
  <tr>
-  <td>Race/ethnicity</td>
+  <td>Race</td>
   <td>Explicitly addresses racial issues, e.g. racial (in)equality, racism, or identity as key themes. Does not necessarily involve skin colour. Art works dealing with physiognomy as racism and basis for discrimination may fit this tag. Also includes prejudice and discrimination against ethnic groups. Can include non-human or fictional groups, e.g. <i>Captain Marvel</i>, which presents racism again the Skrulls, or <i>Binti</i>, where a fictional African group of people are oppressed by other humans and by aliens. <i>Brave New World</i> would not qualify, though it would be tagged with “inequality” (though it doesn’t include machine vision).</td>
  </tr>
  <tr>
