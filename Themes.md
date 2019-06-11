@@ -29,7 +29,7 @@
   <td>Self-piloting vehicle, including drones, self-driving cars, delivery bots etc.</td>
  </tr>
  <tr>
-  <td>Biographical</td>
+  <td>Biographical <b><u>(REVISIT)</u></b></td>
   <td>Both autobiographical and biographical. Works narrating the experiences of an actual person, current, past or fictional.</td>
  </tr>
  <tr>
@@ -57,7 +57,7 @@
   <td>Illegal activity.</td>
  </tr>
  <tr>
-  <td>Critical</td>
+  <td>Critical <b><u>(REVISIT)</u></b></td>
   <td></td>
  </tr>
 <tr>
@@ -65,11 +65,11 @@
   <td>A being with both organic and mechanical/machinic body parts.</td>
  </tr>
  <tr>
-  <td>Dystopian</td>
+  <td>Dystopian <b><u>(REVISIT)</u></b></td>
   <td>Set in or about an imagined state or society in which there is great suffering or injustice, typically one that is totalitarian or post-apocalyptic.</td>
  </tr>
  <tr>
-  <td>Economy</td>
+  <td>Economy <b><u>(REVISIT)</u></b></td>
   <td></td>
  </tr>
  <tr>
@@ -81,11 +81,11 @@
   <td>Family relationships and the familial tie itself. Can include nuclear family (parents, children), extended family (grandparents, cousins), and even more distant relatives if kinship is important. Could include DNA used to map families. Is not limited to humans, however, our understanding here builds on the human concepts of family, e.g. a group of non-related individuals who refer to themselves as a family (as in the fan fiction trope "chosen family").</td>
  </tr>
  <tr>
-  <td>Free will</td>
-  <td></td>
+  <td>Free will <b><u>(REVISIT)</u></b></td>
+  <td>The individual’s ability to make choices that aren’t predetermined or pre-programmed.</td>
  </tr>
  <tr>
-  <td>Gender</td>
+  <td>Gender <b><u>(REVISIT)</u></b></td>
   <td>Explicitly addressing gender issues, e.g. gender (in)equality, gender identity or gender presentation. Does not works where gender is simply present without being problematised or presented as an important theme in the work itself. Highly sexualised appearance alone is about the protagonist, and should not be tagged in themes, unless it is clearly also a theme.</td>
  </tr>
  <tr>
@@ -93,11 +93,11 @@
   <td>Emotional responses to loss.</td>
  </tr>
  <tr>
-  <td>Hacking</td>
-  <td></td>
+  <td>Hacking <b><u>(REVISIT)</u></b></td>
+  <td>Repurposing existing technology for purposes it was not originally intended for. Could also be the gaining of unauthorized access to technological systems and/or data is a key theme. Not necessarily illegal or framed as morally wrong or destructive.</td>
  </tr>
  <tr>
-  <td>Horror</td>
+  <td>Horror <b><u>(REVISIT)</u></b></td>
   <td>Evoke fear, repulsion, disgust, terror and/or works that have elements of the grotesque, eerie, monstrous.</td>
  </tr>
  <tr>
@@ -137,7 +137,7 @@
   <td>Can be funny, silly, fun, joyful, whimsical. Not only goal-oriented, e.g. <i>Just Dance</i> or <i>Snapchat</i>.</td>
  </tr>
  <tr>
-  <td>Race</td>
+  <td>Race <b><u>(REVISIT)</u></b></td>
   <td>Explicitly addresses racial issues, e.g. racial (in)equality, racism, or identity as key themes. Does not necessarily involve skin colour. Art works dealing with physiognomy as racism and basis for discrimination may fit this tag. Also includes prejudice and discrimination against ethnic groups. Can include non-human or fictional groups, e.g. <i>Captain Marvel</i>, which presents racism again the Skrulls, or <i>Binti</i>, where a fictional African group of people are oppressed by other humans and by aliens. <i>Brave New World</i> would not qualify, though it would be tagged with “inequality” (though it doesn’t include machine vision).</td>
  </tr>
  <tr>
@@ -157,7 +157,7 @@
   <td>Websites and applications which enable users to create and share content or to participate in social networking.</td>
  </tr>
  <tr>
-  <td>Speculative</td>
+  <td>Speculative <b><u>(REVISIT)</u></b></td>
   <td>Emphasis on what could have happened/what could happen, possible scenarios. Can include the improbable or the fairly realistic, and can be imaginative, contrafactual, or fantastic.</td>
  </tr>
  <tr>
@@ -165,7 +165,7 @@
   <td>Watch, monitoring, guard kept over a person, place, group. Spying or supervision, often for the purpose of direction or control, superintendence. Includes sousveillance, coveillance, self-surveillance.</td>
  </tr>
  <tr>
-  <td>Utopian</td>
+  <td>Utopian <b><u>(REVISIT)</u></b></td>
   <td>Set in or about an imagined community or society that possesses highly desirable or nearly perfect qualities for its citizens.</td>
  </tr>
  <tr>
