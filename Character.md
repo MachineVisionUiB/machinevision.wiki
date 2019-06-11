@@ -52,7 +52,7 @@ If the user is a character, type User and select that option in the autocomplete
   <td>Presents as male. </td>
  </tr>
  <tr>
-  <td>Trans</td>
+  <td>Trans <b><u>(REVISIT)</u></b></td>
   <td>A character who has changed gender or, for non-humans, a comparable category.</td>
  </tr>
  <tr>
