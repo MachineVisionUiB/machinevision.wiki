@@ -4,6 +4,8 @@
 * Try starting the definition with "Works that reflect upon or question..." and finish with "... is a key theme in the work." 
 * Note: If not otherwise specified, the tags are not necessarily limited to _human_ society.
 
+---
+
 ### Current taxonomy
 <table>
  <tr>
