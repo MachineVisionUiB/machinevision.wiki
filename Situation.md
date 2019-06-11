@@ -1,5 +1,5 @@
 ### Title  
-Title of work + space + parenthesis with the machine vision technology (corresponding to our current taxonomy of [technologies](https://github.com/jilltxt/machinevision/wiki/Technologies-used-and-referenced)).
+Use this format: Title of work + space + parenthesis with the machine vision technology (corresponding to our current taxonomy of [technologies](https://github.com/jilltxt/machinevision/wiki/Technologies-used-and-referenced)).
 
 ---
 ### Overall description  
