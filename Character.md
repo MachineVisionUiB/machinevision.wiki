@@ -1,7 +1,8 @@
 ### How to tag characters:
-* If the user is a character, type User and select that option in the autocomplete. 
+* If the user is a character, type "user" and select that option in the autocomplete. 
 * If the character is a performance by/of a real person, e.g. Joy Buolomwini, write that person's name in quotation marks: "Joy Buolomwini".
 * If you want to refer to a fictional character, create a node for the character, then return to the form, start typing the character's name in this field and it will autocomplete and link up. 
+* There is a possibility that both the user and a user avatar must be listed in the "Characters" (e.g. in _Pokémon Go_). In this case, write "user" or "avatar" as the title (lower case!) and select that option in the autocomplete.
 * If a tag doesn't apply, leave it blank.
 
 ---
