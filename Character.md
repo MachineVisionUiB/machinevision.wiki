@@ -11,7 +11,31 @@ If the user is a character, type User and select that option in the autocomplete
   <th>Description</th>
  </tr>
  <tr>
+  <td>Black</td>
   <td>Text</td>
+ </tr>
+ <tr>
+  <td>Cyborg</td>
+  <td>Text</td>
+ </tr>
+ <tr>
+  <td>Immigrant</td>
+  <td>Text</td>
+ </tr>
+ <tr>
+  <td>Indigenous</td>
+  <td>If a group of people is explicitly framed as being indigenous.</td>
+ </tr>
+ <tr>
+  <td>Not specified</td>
+  <td>Text</td>
+ </tr>
+ <tr>
+  <td>Person of colour</td>
+  <td>Text</td>
+ </tr>
+ <tr>
+  <td>White</td>
   <td>Text</td>
  </tr>
 </table>
@@ -21,8 +45,20 @@ If the user is a character, type User and select that option in the autocomplete
   <th>Description</th>
  </tr>
  <tr>
-  <td>Text</td>
-  <td>Text</td>
+  <td>Female</td>
+  <td>Presents as female. </td>
+ </tr>
+ <tr>
+  <td>Male</td>
+  <td>Presents as male. </td>
+ </tr>
+ <tr>
+  <td>Trans</td>
+  <td>A character who has changed gender or, for non-humans, a comparable category.</td>
+ </tr>
+ <tr>
+  <td>Non-binary/other</td>
+  <td>“Other” refers to fictional genders, such as alien species with three genders or no genders.</td>
  </tr>
 </table>
 <table>
@@ -31,8 +67,24 @@ If the user is a character, type User and select that option in the autocomplete
   <th>Description</th>
  </tr>
  <tr>
-  <td>Text</td>
-  <td>Text</td>
+  <td>Animal</td>
+  <td>Non-human animal or animal-like creature. Can include actual animals living on Earth and fictional animals. A robot dog should be tagged with “Animal” and “Machine”. The emphasis is not on organic nature but representation.</td>
+ </tr>
+ <tr>
+  <td>Cyborg</td>
+  <td>A being with both organic and mechanical/machinic body parts.</td>
+ </tr>
+ <tr>
+  <td>Fictional species</td>
+  <td>E.g. elves, orcs, extra-terrestrials.</td>
+ </tr>
+ <tr>
+  <td>Human</td>
+  <td>Character appears to be more or less equivalent to homo sapiens.</td>
+ </tr>
+ <tr>
+  <td>Machine</td>
+  <td>Includes robots and androids, as well as AI systems etc.</td>
  </tr>
 </table>
 <table>
@@ -41,8 +93,20 @@ If the user is a character, type User and select that option in the autocomplete
   <th>Description</th>
  </tr>
  <tr>
-  <td>Text</td>
-  <td>Text</td>
+  <td>Child</td>
+  <td>Young, immature person who would typically be looked after by older people. If character’s age changes during the course of the work, either tag the most dominant or important age, or if several ages are important, tag all.</td>
+ </tr>
+ <tr>
+  <td>Young adult</td>
+  <td>Teenager or young person who is partly but not fully independent yet.</td>
+ </tr>
+ <tr>
+  <td>Adult</td>
+  <td>Mature member of society.</td>
+ </tr>
+ <tr>
+  <td>Elderly</td>
+  <td>Senior member of society. Would often be represented as retired or having physical characteristics of age, such as grey hair, failing body etc.</td>
  </tr>
 </table>
 
