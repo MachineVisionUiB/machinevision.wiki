@@ -1,11 +1,11 @@
 ### Title  
-* Use this format: Title of work + space + parenthesis with the machine vision technology (corresponding to our current taxonomy of [technologies](https://github.com/jilltxt/machinevision/wiki/Technologies-used-and-referenced)).
+* Use this format: Title of work + space + parenthesis with the machine vision technology (corresponding to our current taxonomy of [technologies](https://github.com/jilltxt/machinevision/wiki/Technologies-used-and-referenced)). 
 * If there are multiple technologies in one "Situation", use the primary technology in the title's brackets. If it's impossible to separate two technologies, create a new "Situation" for the other. For example: In _Her_, you encounter an AI operating system, a camera gadget, and an AR video game. These are listed as "Her (AI)" and "Her (Augmented reality)" because the camera is not emphasized and enables the operating system. The other two are clearly separate technologies.
 
 ---
 ### Overall description  
 **Brief description:**   
-* Please give a 1-2 sentence description of the situation machine vision is used in.  
+* Please give a 1-2 sentence description of the situation machine vision is used in. Remember to put a more detailed description of the technology here, e.g. "Touch screen analysis" in the "Minority Report (Augmented Reality)" Situation.
 
 **Multimedia:**  
 
