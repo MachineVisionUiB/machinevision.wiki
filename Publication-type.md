@@ -17,7 +17,3 @@
 * _-Electronic literature_
 * Other
 * _-Advertisement _
-
----
-
-Go back to the [database guide](https://github.com/jilltxt/machinevision/wiki/Database-guide) home page.
