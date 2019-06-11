@@ -1,11 +1,12 @@
 ### How to tag characters:
 If the user is a character, type User and select that option in the autocomplete. If you instead want to refer to a fictional character, create a node for the character, then return to the form, start typing the character's name in this field and it will autocomplete and link up. If a tag doesn't apply, leave it blank.
 
+---
 ### Current taxonomy:
-* Name:
-* Customizable: If all possible creatures are human, you can choose “customizable human”.  
-* Marginalized: 
-* Optional notes: These notes are only visible to users who are logged into the database.
+* **Name:**
+* **Customizable:** If all possible creatures are human, you can choose “customizable human”.  
+* **Marginalized:** 
+* **Optional notes:** These notes are only visible to users who are logged into the database.
 <table>
  <tr>
   <th>Race/ethnicity</th>
