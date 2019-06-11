@@ -165,7 +165,3 @@
   <td>War or the military is a key theme. Distinguised from the tag “Conflict” by the focus on the mechanics, cruelties, tactics or similar of war rather than on the opposing standpoints or interests as such. Both “War” and “Conflict” may be important in the same work.</td>
  </tr>
 </table>
-
----
-
-Go back to the [database guide](https://github.com/jilltxt/machinevision/wiki/Database-guide) home page.
