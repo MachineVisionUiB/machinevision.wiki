@@ -46,6 +46,7 @@ If all possible creatures are human, you can choose “customizable human”.
   <td>Text</td>
  </tr>
 </table>
+
 * Agency
 * Attitude to machine vision
 * Optional notes
