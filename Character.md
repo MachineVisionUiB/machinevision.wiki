@@ -1,8 +1,8 @@
 ### How to tag characters:
 If the user is a character, type User and select that option in the autocomplete. If you instead want to refer to a fictional character, create a node for the character, then return to this form, start typing the character's name in this field and it will autocomplete and link up.
 
-### Create character:
-* Name
+### Current taxonomy:
+* Name:
 * Customizable: If all possible creatures are human, you can choose “customizable human”.  
 * Marginalized: 
 * Optional notes: These notes are only visible to users who are logged into the database.
@@ -36,6 +36,7 @@ If the user is a character, type User and select that option in the autocomplete
   <td>Text</td>
  </tr>
 </table>
+<br>
 <table>
  <tr>
   <th>Gender</th>
@@ -58,6 +59,7 @@ If the user is a character, type User and select that option in the autocomplete
   <td>“Other” refers to fictional genders, such as alien species with three genders or no genders.</td>
  </tr>
 </table>
+<br>
 <table>
  <tr>
   <th>Species</th>
@@ -84,6 +86,7 @@ If the user is a character, type User and select that option in the autocomplete
   <td>Includes robots and androids, as well as AI systems etc.</td>
  </tr>
 </table>
+<br>
 <table>
  <tr>
   <th>Age</th>
@@ -106,6 +109,7 @@ If the user is a character, type User and select that option in the autocomplete
   <td>Senior member of society. Would often be represented as retired or having physical characteristics of age, such as grey hair, failing body etc.</td>
  </tr>
 </table>
+<br>
 <table>
  <tr>
   <th>Agency</th>
@@ -136,6 +140,7 @@ If the user is a character, type User and select that option in the autocomplete
   <td></td>
  </tr>
 </table>
+<br>
 <table>
  <tr>
   <th>Attitude to machine vision</th>
