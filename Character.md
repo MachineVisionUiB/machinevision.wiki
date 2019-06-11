@@ -207,7 +207,3 @@ If the user is a character, type User and select that option in the autocomplete
   <td></td>
  </tr>
 </table>
-
----
-
-Go back to the [database guide](https://github.com/jilltxt/machinevision/wiki/Database-guide) home page.
