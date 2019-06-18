@@ -23,17 +23,20 @@
 * See [Sentiment](https://github.com/jilltxt/machinevision/wiki/Sentiment). This is the attitude towards the machine vision as implied by or supported by the work itself, if applicable.
 ---
 ### Operator of the machine vision  
-**What characterizes the operator(s) of the machine vision technology in this situation?**   
+**What characterizes the operator(s) of the machine vision technology in this situation?**  
+ 
 **Which character(s) operate(s) the machine vision in this situation?**  
 * Type the name of the characters. Add them if they do not already have nodes in the database.  
----
+  
 **Operator feels that the machine vision is:**  
 * See [Sentiment](https://github.com/jilltxt/machinevision/wiki/Sentiment).  
 ---
 ### Viewed by machine vision  
 **Who is viewed by the machine vision in this situation?**  
+
 **Which character(s) are viewed by the machine vision in this situation?**  
 * Type the name of the characters. Add them if they do not already have nodes in the database.  
+
 **Viewed person feels that machine vision is:**  
 * See [Sentiment](https://github.com/jilltxt/machinevision/wiki/Sentiment).  
 ---
@@ -47,5 +50,7 @@
 ---
 ### Processes: What is the machine vision doing?  
 **What is the machine vision doing in this specific situation?**  
+
 **How does the machine vision function in a larger (societal/institutional/interpersonal) context?**  
+
 **Relationships humans/machine vision**  
