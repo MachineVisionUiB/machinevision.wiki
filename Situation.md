@@ -26,8 +26,7 @@
 **What characterizes the operator(s) of the machine vision technology in this situation?**   
 **Which character(s) operate(s) the machine vision in this situation?**  
 * Type the name of the characters. Add them if they do not already have nodes in the database.  
-* Please type the name of a character that has already been created, or create a node for the character if not already created.  
-
+---
 **Operator feels that the machine vision is:**  
 * See [Sentiment](https://github.com/jilltxt/machinevision/wiki/Sentiment).  
 ---
