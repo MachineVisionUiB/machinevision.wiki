@@ -9,11 +9,10 @@
 ### Current taxonomy:
 **Name:**  
 
-**Customizable:** If all possible creatures are human, you can choose “customizable human”.  
+**Customizable:**  
+* If all possible creatures are human, you can choose “customizable human”.  
 
 **Marginalized:**  
-
-**Optional notes:** These notes are only visible to users who are logged into the database.  
 
 <table>
  <tr>
@@ -152,4 +151,7 @@
 <br>  
 
 **Attitude to machine vision:**  
-* See [Sentiment](https://github.com/jilltxt/machinevision/wiki/Sentiment)
+* See [Sentiment](https://github.com/jilltxt/machinevision/wiki/Sentiment).  
+
+**Optional notes:**  
+* These notes are only visible to users who are logged into the database.  
