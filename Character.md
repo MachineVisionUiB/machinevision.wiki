@@ -7,14 +7,18 @@
 
 ---
 ### Current taxonomy:
-* **Name:**
-* **Customizable:** If all possible creatures are human, you can choose “customizable human”.  
-* **Marginalized:** 
-* **Optional notes:** These notes are only visible to users who are logged into the database.
+**Name:**  
+
+**Customizable:** If all possible creatures are human, you can choose “customizable human”.  
+
+**Marginalized:**  
+
+**Optional notes:** These notes are only visible to users who are logged into the database.  
+
 <table>
  <tr>
   <th>Race/ethnicity</th>
-  <th>Description</th>
+  <th></th>
  </tr>
  <tr>
   <td>Black</td>
@@ -45,7 +49,7 @@
 <table>
  <tr>
   <th>Gender</th>
-  <th>Description</th>
+  <th></th>
  </tr>
  <tr>
   <td>Female</td>
@@ -68,7 +72,7 @@
 <table>
  <tr>
   <th>Species</th>
-  <th>Description</th>
+  <th></th>
  </tr>
  <tr>
   <td>Animal</td>
@@ -95,7 +99,7 @@
 <table>
  <tr>
   <th>Age</th>
-  <th>Description</th>
+  <th></th>
  </tr>
  <tr>
   <td>Child</td>
@@ -118,7 +122,7 @@
 <table>
  <tr>
   <th>Agency</th>
-  <th>Description</th>
+  <th></th>
  </tr>
  <tr>
   <td>- None -</td>
@@ -145,70 +149,7 @@
   <td></td>
  </tr>
 </table>
-<br>
-<table>
- <tr>
-  <th>Attitude to machine vision</th>
-  <th>Description</th>
- </tr>
- <tr>
-  <td>Alien</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Dangerous</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Exciting (revisit)</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Flawed</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Fun</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Helpful</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Hostile</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Intimate</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Intrusive</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Misleading</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Mixed</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Neutral</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Oppressive</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Overwhelming</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Subversive </td>
-  <td></td>
- </tr>
-</table>
+<br>  
+
+**Attitude to machine vision:**  
+* See [Sentiment](https://github.com/jilltxt/machinevision/wiki/Sentiment)
