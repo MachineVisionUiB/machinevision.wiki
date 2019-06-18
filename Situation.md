@@ -40,7 +40,7 @@
 **Viewed person feels that machine vision is:**  
 * See [Sentiment](https://github.com/jilltxt/machinevision/wiki/Sentiment).  
 ---
-### Who owns/developed the technology  
+### Who owns/developed the technology (referenced in the work)?  
 * AI
 * Individual
 * Collective
