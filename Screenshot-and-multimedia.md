@@ -1,1 +1,1 @@
-If possible, use screenshots/multimedia content that clearly show the machine vision relevance of the work.
+* Use screenshots/multimedia content that clearly show the machine vision relevance of the work.
