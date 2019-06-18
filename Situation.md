@@ -50,7 +50,44 @@
 ---
 ### Processes: What is the machine vision doing?  
 **What is the machine vision doing in this specific situation?**  
+* Analysing
+* Capturing
+* Comparing
+* Emoting
+* Generating
+* Identifying
+* Interpreting
+* Locating
+* Matching
+* Recording
+* Revealing
+* Targeting
+* Understanding  
 
 **How does the machine vision function in a larger (societal/institutional/interpersonal) context?**  
+* Advising
+* Controlling
+* Deceiving
+* Decorating/embellishing
+* Inciting/provoking
+* Informing/illustrating/demonstrating
+* Inspiring/motivating
+* Killing
+* Oppressing
+* Persuading
+* Predicting
+* Preventing
+* Problem solving
+* Remembering
+* Replacing
+* Subverting
+* Transforming  
 
 **Relationships humans/machine vision**  
+*  Binary subject/object relationship is problematic
+* Cooperative
+* Coopted
+* Hierarchical
+* No clear operator
+* Oppositional
+* There is an operator of the machine vision 
