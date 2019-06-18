@@ -7,10 +7,14 @@
 **Brief description:**   
 * Please give a 1-2 sentence description of the situation machine vision is used in. Remember to put a more detailed description of the technology here, e.g. "Touch screen analysis" in the "Minority Report (Augmented Reality)" Situation.
 
-**Multimedia:**  
-
 **Quotes:**   
 * See [Quotes](https://github.com/jilltxt/machinevision/wiki/Quotes).  
+
+**Screenshots or images:**
+* See [Screenshot and multimedia](https://github.com/jilltxt/machinevision/wiki/Screenshot-and-multimedia).
+
+**Multimedia:**  
+* See [Screenshot and multimedia](https://github.com/jilltxt/machinevision/wiki/Screenshot-and-multimedia).
 
 **Which machine vision technologies are involved in this situation?**  
 * See [Technologies](https://github.com/jilltxt/machinevision/wiki/Technologies-used-and-referenced).  
@@ -21,6 +25,7 @@
 ### Operator of the machine vision  
 **What characterizes the operator(s) of the machine vision technology in this situation?**   
 **Which character(s) operate(s) the machine vision in this situation?**  
+* Type the name of the characters. Add them if they do not already have nodes in the database.  
 * Please type the name of a character that has already been created, or create a node for the character if not already created.  
 
 **Operator feels that the machine vision is:**  
@@ -29,6 +34,7 @@
 ### Viewed by machine vision  
 **Who is viewed by the machine vision in this situation?**  
 **Which character(s) are viewed by the machine vision in this situation?**  
+* Type the name of the characters. Add them if they do not already have nodes in the database.  
 **Viewed person feels that machine vision is:**  
 * See [Sentiment](https://github.com/jilltxt/machinevision/wiki/Sentiment).  
 ---
