@@ -1,1 +1,3 @@
-Text
+### Entries 
+* Make one entry for each season or group of episodes, e.g. _Black Mirror_ (season 1). Episodic games can be grouped similarly. To preserve information about the year of publication, don't group episodes that are more than two years apart. Use the publication year of the first work.
+* A situation can in some cases be connected to more than one work. For instance, if the Tardis was a machine vision technology, we could have one situation for the Tardis that was connected to multiple seasons of Doctor Who.
