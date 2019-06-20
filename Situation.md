@@ -32,6 +32,11 @@
 * See [Sentiment](https://github.com/jilltxt/machinevision/wiki/Sentiment).  
 ---
 ### Viewed by machine vision  
+**Is the person(s) being viewed represented as being aware of being viewed?   
+* Aware:  
+* Unaware:  
+* Partially aware: Some people may be aware, or people are aware that there is some machine vision, but not fully aware of the extent.  
+
 **Who is viewed by the machine vision in this situation?**  
 
 **Which character(s) are viewed by the machine vision in this situation?**  
