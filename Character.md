@@ -150,8 +150,5 @@
 </table>
 <br>  
 
-**Attitude to machine vision:**  
-* See [Sentiment](https://github.com/jilltxt/machinevision/wiki/Sentiment).  
-
 **Optional notes:**  
 * These notes are only visible to users who are logged into the database.  
