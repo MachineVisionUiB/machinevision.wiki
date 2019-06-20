@@ -165,6 +165,10 @@
   <td>Watch, monitoring, guard kept over a person, place, group. Spying or supervision, often for the purpose of direction or control, superintendence. Includes sousveillance, coveillance, self-surveillance.</td>
  </tr>
  <tr>
+  <td>Urban</td>
+  <td>Cities and urban environments.</td>
+ </tr>
+ <tr>
   <td>Utopian <b><u>(REVISIT)</u></b></td>
   <td>Set in or about an imagined community or society that possesses highly desirable or nearly perfect qualities for its citizens.</td>
  </tr>
