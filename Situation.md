@@ -41,6 +41,7 @@
 * See [Sentiment](https://github.com/jilltxt/machinevision/wiki/Sentiment).  
 ---
 ### Who owns/developed the technology (referenced in the work)?  
+This refers to the owner as represented in the work (the fictional world, or the artwork itself), and not what is outside of the work, in the real world. In <i>Pokémon Go</i>, we do not reference Niantic, because Niantic is not referenced in the gameworld. Tag when the work highlights fictional or real-world owners, e.g. Google.  
 * AI
 * Individual
 * Collective
