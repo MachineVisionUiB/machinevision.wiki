@@ -33,6 +33,10 @@
   <td>Both autobiographical and biographical. Works narrating the experiences of an actual person, current, past or fictional.</td>
  </tr>
  <tr>
+  <td>City</td>
+  <td>Urban environments.</td>
+ </tr>
+ <tr>
   <td>Climate change</td>
   <td>If the setting is explicitly climate change-related, e.g. set in a world after the climate has changed, or if climate change is a clear theme.</td>
  </tr>
@@ -163,10 +167,6 @@
  <tr>
   <td>Surveillance</td>
   <td>Watch, monitoring, guard kept over a person, place, group. Spying or supervision, often for the purpose of direction or control, superintendence. Includes sousveillance, coveillance, self-surveillance.</td>
- </tr>
- <tr>
-  <td>Urban</td>
-  <td>Cities and urban environments.</td>
  </tr>
  <tr>
   <td>Utopian <b><u>(REVISIT)</u></b></td>
