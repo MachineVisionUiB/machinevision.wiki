@@ -18,6 +18,10 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
   <td>Fraught with danger or risk; causing or occasioning danger; perilous, hazardous, risky, unsafe.</td>
  </tr>
  <tr>
+  <td>Empowering</td>
+  <td></td>
+ </tr>
+ <tr>
   <td>Exciting <b><u>(REVISIT)</u></b></td>
   <td>A positive, enthusiastic attitude.</td>
  </tr>
@@ -64,6 +68,14 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
  <tr>
   <td>Overwhelming</td>
   <td>Sensory/information overload, too much, inability to process.</td>
+ </tr>
+ <tr>
+  <td>Prosocial</td>
+  <td></td>
+ </tr>
+ <tr>
+  <td>Protective</td>
+  <td></td>
  </tr>
  <tr>
   <td>Subversive</td>
