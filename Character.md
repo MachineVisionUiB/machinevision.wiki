@@ -43,14 +43,13 @@
   <td>Text</td>
  </tr>
 <tr>
-  <td>Asian</td>
-  <td>Text Text [added by Ragnhild and Jill 03.07.2019,needs discussion/definition]</td>
+  <td>Asian <b><u>(REVISIT)</u></b></td>
+  <td></td>
  </tr>
 <tr>
-  <td>Multiple/Complex</td>
-  <td>Text [added by Ragnhild and Jill 03.07.2019, needs discussion/definition]</td>
+  <td>Multiple/Complex <b><u>(REVISIT)</u></b></td>
+  <td></td>
  </tr>
-
 </table>
 <br>
 <table>
