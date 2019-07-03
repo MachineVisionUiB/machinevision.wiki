@@ -48,7 +48,7 @@
  </tr>
  <tr>
   <td>White</td>
-  <td>Text</td>
+  <td></td>
  </tr>
 </table>
 <br>
