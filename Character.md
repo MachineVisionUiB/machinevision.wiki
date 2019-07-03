@@ -42,6 +42,15 @@
   <td>White</td>
   <td>Text</td>
  </tr>
+<tr>
+  <td>Asian</td>
+  <td>Text Text [added by Ragnhild and Jill 03.07.2019,needs discussion/definition]</td>
+ </tr>
+<tr>
+  <td>Multiple/Complex</td>
+  <td>Text [added by Ragnhild and Jill 03.07.2019, needs discussion/definition]</td>
+ </tr>
+
 </table>
 <br>
 <table>
