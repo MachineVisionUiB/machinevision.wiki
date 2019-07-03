@@ -19,6 +19,10 @@
   <th></th>
  </tr>
  <tr>
+  <td>Asian <b><u>(REVISIT)</u></b></td>
+  <td></td>
+ </tr>
+ <tr>
   <td>Black</td>
   <td></td>
  </tr>
@@ -31,6 +35,10 @@
   <td>If a group of people is explicitly framed as being indigenous.</td>
  </tr>
  <tr>
+  <td>Multiple/Complex <b><u>(REVISIT)</u></b></td>
+  <td></td>
+ </tr>
+ <tr>
   <td>Not specified</td>
   <td></td>
  </tr>
@@ -41,14 +49,6 @@
  <tr>
   <td>White</td>
   <td>Text</td>
- </tr>
-<tr>
-  <td>Asian <b><u>(REVISIT)</u></b></td>
-  <td></td>
- </tr>
-<tr>
-  <td>Multiple/Complex <b><u>(REVISIT)</u></b></td>
-  <td></td>
  </tr>
 </table>
 <br>
