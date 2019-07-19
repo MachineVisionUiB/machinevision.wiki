@@ -56,6 +56,7 @@ This refers to the owner as represented in the work (the fictional world, or the
 ---
 ### Processes: What is the machine vision doing?  
 **What is the machine vision doing in this specific situation?**  
+* Altering
 * Analysing
 * Capturing
 * Comparing
