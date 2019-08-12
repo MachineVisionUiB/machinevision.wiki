@@ -90,7 +90,7 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
   <td>Revealing and/or undermining power structures, dominant systems or institutions. Often includes activists, hackers.</td>
  </tr>
  <tr>
-  <td>Wondrous/Awe</td>
-  <td>The machine vision technology inspires a sense of wonder or awe. (DRAFT ADDED BY JILL 09.07.2019 - NEEDS DISCUSSION)</td>
+  <td>Wondrous</td>
+  <td>Awe-inspiring, amazing, sublime.</td>
  </tr>
 </table>
