@@ -18,6 +18,10 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
   <td>Fraught with danger or risk; causing or occasioning danger; perilous, hazardous, risky, unsafe.</td>
  </tr>
  <tr>
+  <td>Disgusting</td>
+  <td></td>
+ </tr>
+ <tr>
   <td>Empowering</td>
   <td></td>
  </tr>
