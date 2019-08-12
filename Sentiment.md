@@ -91,6 +91,6 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
  </tr>
  <tr>
   <td>Wondrous</td>
-  <td>Awe-inspiring, amazing, sublime.</td>
+  <td>Awe-inspiring, amazing, and/or sublime.</td>
  </tr>
 </table>
