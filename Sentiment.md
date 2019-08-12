@@ -14,12 +14,16 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
   <td>Of a foreign nature or character; strange, unfamiliar, different.</td>
  </tr>
  <tr>
+  <td>Creepy</td>
+  <td>Disconcerting, causes unease without immediate clear threat.</td>
+ </tr>
+ <tr>
   <td>Dangerous <b><u>(REVISIT)</u></b></td>
   <td>Fraught with danger or risk; causing or occasioning danger; perilous, hazardous, risky, unsafe.</td>
  </tr>
  <tr>
   <td>Disgusting</td>
-  <td></td>
+  <td>Arouses a visceral feeling of revulsion.</td>
  </tr>
  <tr>
   <td>Empowering</td>
