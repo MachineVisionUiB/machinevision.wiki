@@ -11,10 +11,13 @@ Start with the type of node you are exporting data about, then the fields you ar
 `Nodetype--field1-field2-field3`
 
 so for instance:
+
 `Situation--sentiments--techused`
+
 The machine-readable name has to be the same but with underscores.
 
 All views/data exports should be tagged **machinevision**.
+
 http://jilltxt.net/wp-content/uploads/dataexport-conventions2.png
 
 http://jilltxt.net/wp-content/uploads/dataexport-conventions3-1.png
