@@ -1,7 +1,7 @@
 ## Sites for sharing data and research materials
-Sharepoint: For saving data exports, project files, research notes, abstracts, etc privately within the group.
-Github: Wiki for documentation of coding schema (public), Issue tracker for development of database and coding schema.
-UiB website, Researchgate, Tumblr, Instagram etc for dissemination and public sharing.
+* Sharepoint: For saving data exports, project files, research notes, abstracts, etc privately within the group.
+* Github: Wiki for documentation of coding schema (public), Issue tracker for development of database and coding schema.
+* UiB website, Researchgate, Tumblr, Instagram etc for dissemination and public sharing.
 
 ## Naming conventions for files in Sharepoint:
 (coming soon)
