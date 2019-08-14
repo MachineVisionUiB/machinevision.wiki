@@ -22,6 +22,12 @@ All views/data exports should be tagged **machinevision**.
 
 ![](http://jilltxt.net/wp-content/uploads/dataexport-conventions2.png)
 
+The menu path or URL should follow the same basic pattern, e.g.
+
+`data/situations/technologies-doing-functioning-context-owner-viewed
+`
+Or as shown in this screenshot:
+
 ![](http://jilltxt.net/wp-content/uploads/dataexport-conventions3-1.png)
 
 ### Imports into excel to get ready for Gephi:
