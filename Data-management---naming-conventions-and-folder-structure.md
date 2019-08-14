@@ -18,16 +18,16 @@ The machine-readable name has to be the same but with underscores.
 
 All views/data exports should be tagged **machinevision**.
 
-http://jilltxt.net/wp-content/uploads/dataexport-conventions2.png
+![](http://jilltxt.net/wp-content/uploads/dataexport-conventions2.png)
 
-http://jilltxt.net/wp-content/uploads/dataexport-conventions3-1.png
+![](http://jilltxt.net/wp-content/uploads/dataexport-conventions3-1.png)
 
 ### Imports into excel to get ready for Gephi:
 Rename the sheet with the original import **Full dataset downloaded** and set it too protected.
 At the top of the sheet, put the URL of the data export view in 14pt, bold. Below this, type the date.
 Then import the CSV file so it starts in cell A3. It should look like this:
 
-http://jilltxt.net/wp-content/uploads/data-export-conventions1.png
+![](http://jilltxt.net/wp-content/uploads/data-export-conventions1.png)
 
 Then create a separate sheet where you work with the data, removing unnecessary columns, removing duplicates etc. Title this "selected data" and protect it. Make more sheets if you are trying to do different things. The important thing is not to tamper with the full dataset, so we always know what the original data was.
 
