@@ -14,7 +14,7 @@ Start with the type of node you are exporting data about, then the fields you ar
 
 so for instance:
 
-`Situation--sentiments--techused`
+`Situation--sentiments-techused`
 
 The machine-readable name has to be the same but with underscores.
 
