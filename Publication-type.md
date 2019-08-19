@@ -1,4 +1,4 @@
-Remember to tag both the main category and the type, e.g. "Narrative" _and_ "Film" or "Other"_ and _"Music video".
+Remember to tag both the main category and the type, e.g. "Narrative" _and_ "Film", or "Other" _and_ "Music video".
 
 ### Current taxonomy
 * **Art**
