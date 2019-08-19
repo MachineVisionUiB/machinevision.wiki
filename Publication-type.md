@@ -1,3 +1,5 @@
+Remember to tag both the main category and the type, e.g. "Narrative" _and_ "Film" or "Other"_ and _"Music video".
+
 ### Current taxonomy
 * **Art**
 * * Video art
