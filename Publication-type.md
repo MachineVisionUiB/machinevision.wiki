@@ -19,3 +19,4 @@ Remember to tag both the main category and the type, e.g. "Narrative" _and_ "Fil
 * * Electronic literature
 * **Other**
 * * Advertisement
+* * Music video
