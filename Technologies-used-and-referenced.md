@@ -85,7 +85,7 @@ These are cultural definitions for the purpose of our project, we are not attemp
   <td>Automated identification of an object using visual data. For our purposes, we do not include facial recognition, which has a separate tag. A fingerprint would be tagged with "Biometrics", but not "Object Recognition", despite the purely technical level being similar.</td>
  </tr>
  <tr>
-  <td>Optical implant</td>
+  <td>Optical/ocular implant</td>
   <td>An implant of some sort has been inserted into peoples' eyes, or is a prosthesis, usually providing enhanced vision, augmented reality displays or recordings of all that is seen. It must function as a body part. Retina implants for the blind, bionic eyes, and Neil Harbisson’s cyborg “antenna” would be included. Standard eyewear (with glass or plastic lenses but no mechanical or digital parts) do not count.</td>
  </tr>
  <tr>
