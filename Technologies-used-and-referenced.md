@@ -77,8 +77,8 @@ These are cultural definitions for the purpose of our project, we are not attemp
   <td>Technologies that register movements. Does not include GPS locations and other remote tracking.</td>
  </tr>
  <tr>
-  <td>Night vision</td>
-  <td>Technologies designed to register objects, shapes and movements in low light conditions, often enhancing the spectral range, e.g. using infrared, near infrared and ultraviolet. Sources of light such as torches are not included.</td>
+  <td>Non-visible spectrum</td>
+  <td>Technologies designed to register objects, shapes and movements in low light conditions, often enhancing the spectral range, e.g. using night vision, infrared, near infrared and ultraviolet. Sources of light such as torches are not included.</td>
  </tr>
  <tr>
   <td>Object recognition</td>
