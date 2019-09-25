@@ -1,5 +1,9 @@
 Jill and Stein Magne will add changes here. Go [home](https://github.com/jilltxt/machinevision/wiki/Home)?
 
+24.09.2019: 
+
+23.09.2019: Jill changed Themes to Topics. Hid sentiments from Creative Work.
+
 09.07.2019: Jill added Wondrous to Sentiments. Needs discussion.
 
 30.05.2019: Jill did the following:
