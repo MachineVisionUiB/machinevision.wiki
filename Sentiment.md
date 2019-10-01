@@ -62,7 +62,7 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
   <td>Gives false information, deceives.</td>
  </tr>
  <tr>
-  <td>Mixed</td>
+  <td>Mixed (DELETE?)</td>
   <td>Several strong opposing sentiments towards machine vision in the work. Tag the specific sentiments as well as “Mixed”.</td>
  </tr>
  <tr>
