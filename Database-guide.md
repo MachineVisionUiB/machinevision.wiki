@@ -1,6 +1,6 @@
 This is a guide on how to enter works in the database. 
 
-* [Work](https://github.com/jilltxt/machinevision/wiki/Work) (no text)
+* [Work](https://github.com/jilltxt/machinevision/wiki/Work)
 * [Creator](https://github.com/jilltxt/machinevision/wiki/Creator)
 * [Year](https://github.com/jilltxt/machinevision/wiki/Year) (no text)
 * [Publication type](https://github.com/jilltxt/machinevision/wiki/Publication-type)
