@@ -1,7 +1,7 @@
 ### When to tag something as a topic?
 * It is foregrounded. 
 * If writing a review about the work, the discussion of the theme would take a full paragraph.
-* Try starting the definition with "Works that reflect upon or question..." and finish with "... is a key theme in the work." 
+* Try starting the definition with "Works that reflect upon or question..." and finish with "... is a key topic in the work." 
 * Note: If not otherwise specified, the tags are not necessarily limited to _human_ society.
 
 ---
