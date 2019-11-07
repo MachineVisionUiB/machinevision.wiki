@@ -18,5 +18,6 @@ Remember to tag both the main category and the type, e.g. "Narrative" _and_ "Fil
 * * Creepypasta
 * * Electronic literature
 * **Other**
-* * Advertisement
 * * Music video
+* * Board game
+* * Advertisement
