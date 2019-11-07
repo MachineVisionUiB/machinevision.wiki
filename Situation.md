@@ -1,18 +1,18 @@
 ### Title  
-* Use this format: _Title of work (2-4 word description of situation)_. Aim for clarity. See [this discussion](https://github.com/jilltxt/machinevision/issues/67) for details.
+Use this format: _Title of work (2-4 word description of situation)_. Aim for clarity. See [this discussion](https://github.com/jilltxt/machinevision/issues/67) for details.
 
 ### Overall description  
 **Brief description:**   
-* Please give description of the situation machine vision is used in. Remember to put a more detailed description of the technology here, e.g. "Touch screen analysis" in the "Minority Report (Augmented Reality)" Situation.
+Please give description of the situation machine vision is used in. Remember to put a more detailed description of the technology here, e.g. "Touch screen analysis" in the "Minority Report (Augmented Reality)" Situation.
 
 **Quotes:**   
-* See [Quotes](https://github.com/jilltxt/machinevision/wiki/Quotes).  
+See [Quotes](https://github.com/jilltxt/machinevision/wiki/Quotes).  
 
-**Screenshots or images:**
-* See [Screenshot and multimedia](https://github.com/jilltxt/machinevision/wiki/Screenshot-and-multimedia).
+**Screenshots or images:**  
+See [Screenshot and multimedia](https://github.com/jilltxt/machinevision/wiki/Screenshot-and-multimedia).
 
 **Multimedia:**  
-* See [Screenshot and multimedia](https://github.com/jilltxt/machinevision/wiki/Screenshot-and-multimedia).
+See [Screenshot and multimedia](https://github.com/jilltxt/machinevision/wiki/Screenshot-and-multimedia).
 
 **Who does what?**  
 * Choose whether what you're adding is A) a Technology Action, B) a character, or C) a Generic Entity Action. 
@@ -23,11 +23,11 @@
 * For each Entity, type in one or more verbs that describe the action they are taking. Use -ing verbs when the Entity is active, and either write _Passive_ or use passive verbs (ending in -ed/-t/-d/irregular) if the Entity is the object or target of the action.
 
 ### Aesthetics and interface
-** Colours
+**Colours**  
 If there are dominant colours in the visuals of the piece note them. You can also include colours in literary works, if certain colours are important in the description.
 
-** Aesthetic characteristics
+**Aesthetic characteristics**  
 Use free tagging to characterize the visual and other stylistic characteristics of the work. 
 
-** Machine P.O.V. 
+**Machine P.O.V.**  
 Tick this box if the work directly shows us the machine vision's point of view. For instance, we may see "as though we are a drone" or "through a surveillance camera", or in a novel, we might read a description of what a robot sees focalised through the robot. 
