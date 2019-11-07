@@ -16,85 +16,18 @@
 
 **Who does what?**  
 * Choose whether what you're adding is A) a Technology Action, B) a character, or C) a Generic Entity Action. 
+* You can add multiple in one Situation.
 * For technology actions, you will get the list of technologies as specified in [Technologies](https://github.com/jilltxt/machinevision/wiki/Technologies-used-and-referenced). 
-* For the characters, you will have to have created a character, and then this will autocomplete in the form when you start typing. 
+* For the [characters](https://github.com/jilltxt/machinevision/wiki/Character), you will have to have created a character, and then this will autocomplete in the form when you start typing.
 * Generic Entity Action: A generic entity ("thing") is an entity like a corporation, a government, an image, the creator of a work) where we are not interested in details about race, age, gender, species etc. Established tags: User, Creator, Corporation, Government, Military, Image, Video, Humans. This is a free tagging list for now, so feel free to add more, but please check to see if your tags autocomplete to avoid duplication or almost-identical terms. Also consider using Character instead - e.g. "Group of cyborgs in X" or "Circle Users" if a group has shared characteristics.
 * For each Entity, type in one or more verbs that describe the action they are taking. Use -ing verbs when the Entity is active, and either write _Passive_ or use passive verbs (ending in -ed/-t/-d/irregular) if the Entity is the object or target of the action.
 
----
-### Operator of the machine vision  
-**What characterizes the operator(s) of the machine vision technology in this situation?**  
- 
-**Which character(s) operate(s) the machine vision in this situation?**  
-* Type the name of the characters. Add them if they do not already have nodes in the database.  
-  
-**Operator feels that the machine vision is:**  
-* See [Sentiment](https://github.com/jilltxt/machinevision/wiki/Sentiment).  
----
-### Viewed by machine vision  
-**Is the person(s) being viewed represented as being aware of being viewed?**  
-* Aware:  
-* Unaware:  
-* Partially aware: Some people may be aware, or people are aware that there is some machine vision, but not fully aware of the extent.  
+### Aesthetics and interface
+** Colours
+If there are dominant colours in the visuals of the piece note them. You can also include colours in literary works, if certain colours are important in the description.
 
-**Who is viewed by the machine vision in this situation?**  
+** Aesthetic characteristics
+Use free tagging to characterize the visual and other stylistic characteristics of the work. 
 
-**Which character(s) are viewed by the machine vision in this situation?**  
-* Type the name of the characters. Add them if they do not already have nodes in the database.  
-
-**Viewed person feels that machine vision is:**  
-* See [Sentiment](https://github.com/jilltxt/machinevision/wiki/Sentiment).  
----
-### Who owns/developed the technology (referenced in the work)?  
-This refers to the owner as represented in the work (the fictional world, or the artwork itself), and not what is outside of the work, in the real world. In <i>Pokémon Go</i>, we do not reference Niantic, because Niantic is not referenced in the gameworld. Tag when the work highlights fictional or real-world owners, e.g. Google.  
-* AI
-* Individual
-* Collective
-* Corporation
-* Government
-* Military 
----
-### Processes: What is the machine vision doing?  
-**What is the machine vision doing in this specific situation?**  
-* Altering
-* Analysing
-* Capturing
-* Comparing
-* Emoting
-* Generating
-* Identifying
-* Interpreting
-* Locating
-* Matching
-* Recording
-* Revealing
-* Targeting
-* Understanding  
-
-**How does the machine vision function in a larger (societal/institutional/interpersonal) context?**  
-* Advising
-* Controlling
-* Deceiving
-* Decorating/embellishing
-* Inciting/provoking
-* Informing/illustrating/demonstrating
-* Inspiring/motivating
-* Killing
-* Oppressing
-* Persuading
-* Predicting
-* Preventing
-* Problem solving
-* Remembering
-* Replacing
-* Subverting
-* Transforming  
-
-**Relationships humans/machine vision**  
-*  Binary subject/object relationship is problematic
-* Cooperative
-* Coopted
-* Hierarchical
-* No clear operator
-* Oppositional
-* There is an operator of the machine vision 
+** Machine P.O.V. 
+Tick this box if the work directly shows us the machine vision's point of view. For instance, we may see "as though we are a drone" or "through a surveillance camera", or in a novel, we might read a description of what a robot sees focalised through the robot. 
