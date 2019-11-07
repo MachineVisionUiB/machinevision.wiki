@@ -17,7 +17,7 @@ See [Screenshot and multimedia](https://github.com/jilltxt/machinevision/wiki/Sc
 **Who does what?**  
 * Choose whether what you're adding is A) a Technology Action, B) a character, or C) a Generic Entity Action. 
 * You can add multiple in one Situation.
-* For technology actions, you will get the list of technologies as specified in [Technologies](https://github.com/jilltxt/machinevision/wiki/Technologies-used-and-referenced). 
+* For technology actions, you will get the list of technologies as specified in [Technologies](https://github.com/jilltxt/machinevision/wiki/Technologies-used-and-referenced). You can tag multiple technologies working as an assemblage by clicking CTRL in Windows.
 * For the [characters](https://github.com/jilltxt/machinevision/wiki/Character), you will have to have created a character, and then this will autocomplete in the form when you start typing.
 * Generic Entity Action: A generic entity ("thing") is an entity like a corporation, a government, an image, the creator of a work) where we are not interested in details about race, age, gender, species etc. Established tags: User, Creator, Corporation, Government, Military, Image, Video, Humans. This is a free tagging list for now, so feel free to add more, but please check to see if your tags autocomplete to avoid duplication or almost-identical terms. Also consider using Character instead - e.g. "Group of cyborgs in X" or "Circle Users" if a group has shared characteristics.
 * For each Entity, type in one or more verbs that describe the action they are taking. Use -ing verbs when the Entity is active, and either write _Passive_ or use passive verbs (ending in -ed/-t/-d/irregular) if the Entity is the object or target of the action.
