@@ -1,12 +1,13 @@
 ### How to tag characters:
 * If you want to refer to a fictional character, create a node for the character, then return to the form, start typing the character's name in this field and it will autocomplete and link up. 
-* If the user is a character or the character is a "blank" avatar (e.g. first-person view without any extra information), use the "Generic Entity Action: User" in Situations.
+* If the user is a character or the character is a "blank" avatar (e.g. first-person view without any extra information), use the "Generic Entity Action: User" in [Situations](https://github.com/jilltxt/machinevision/wiki/Situation).
 * If the character is a performance by/of a real person, e.g. Joy Buolamwini, write that person's name in quotation marks: "Joy Buolamwini".
 * If a tag doesn't apply, leave it blank.
 
 ---
 ### Current taxonomy:
 **Name:**  
+* If the character has no name, put its title/reference as the name and the work in brackets, e.g. _Alien (Alien: Blackout)_ or _UAV operator (Unmanned)_.
 
 **Description:**  
 * Brief description of the character (or role) if appropriate.
