@@ -6,7 +6,7 @@ This is a guide on how to enter works in the database.
 * [Publication type](https://github.com/jilltxt/machinevision/wiki/Publication-type)
 * [URL](https://github.com/jilltxt/machinevision/wiki/URL)
 * [Description](https://github.com/jilltxt/machinevision/wiki/Description)
-* [Themes](https://github.com/jilltxt/machinevision/wiki/Themes) (missing definitions, revisits)
+* [Topics](https://github.com/jilltxt/machinevision/wiki/Topics)
 * [Technologies used and referenced](https://github.com/jilltxt/machinevision/wiki/Technologies-used-and-referenced) (revisits)
 * [Character](https://github.com/jilltxt/machinevision/wiki/Character) (missing definitions, revisits)
 * [Sentiment](https://github.com/jilltxt/machinevision/wiki/Sentiment) (revisits)
