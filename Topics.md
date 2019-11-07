@@ -113,16 +113,8 @@
   <td>Structural differences in power, social status or resources. Can include gender inequality, racial inequality.</td>
  </tr>
  <tr>
-  <td>Intrusive</td>
-  <td></td>
- </tr>
- <tr>
   <td>Labour</td>
   <td>The production of value through paid or unpaid work in a capitalist system.</td>
- </tr>
- <tr>
-  <td>Mystery (listed as delete)</td>
-  <td></td>
  </tr>
  <tr>
   <td>Nature</td>
@@ -151,6 +143,10 @@
  <tr>
   <td>Romantic relationship</td>
   <td>Intimate relationships involving desire, love, infatuation, physical and/or emotional attraction.</td>
+ </tr>
+ <tr>
+  <td>Science fiction</td>
+  <td></td>
  </tr>
  <tr>
   <td>Sex</td>
