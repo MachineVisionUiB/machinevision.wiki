@@ -1,12 +1,9 @@
 ### Title  
-* Use this format: Title of work (2-4 word description of situation). Aim for clarity. See [this discussion](https://github.com/jilltxt/machinevision/issues/67) for details.
-* If there are multiple technologies in one "Situation", use the primary technology in the title's brackets. If it's impossible to separate two technologies, create a new "Situation" for the other. For example: In _Her_, you encounter an AI operating system, a camera gadget, and an AR video game. These are listed as "Her (AI)" and "Her (Augmented reality)" because the camera is not emphasized and enables the operating system. The other two are clearly separate technologies.
+* Use this format: _Title of work (2-4 word description of situation)_. Aim for clarity. See [this discussion](https://github.com/jilltxt/machinevision/issues/67) for details.
 
-
----
 ### Overall description  
 **Brief description:**   
-* Please give a 1-2 sentence description of the situation machine vision is used in. Remember to put a more detailed description of the technology here, e.g. "Touch screen analysis" in the "Minority Report (Augmented Reality)" Situation.
+* Please give description of the situation machine vision is used in. Remember to put a more detailed description of the technology here, e.g. "Touch screen analysis" in the "Minority Report (Augmented Reality)" Situation.
 
 **Quotes:**   
 * See [Quotes](https://github.com/jilltxt/machinevision/wiki/Quotes).  
@@ -17,11 +14,11 @@
 **Multimedia:**  
 * See [Screenshot and multimedia](https://github.com/jilltxt/machinevision/wiki/Screenshot-and-multimedia).
 
-**Which machine vision technologies are involved in this situation?**  
-* See [Technologies](https://github.com/jilltxt/machinevision/wiki/Technologies-used-and-referenced).  
+**Who does what?**  
+* Choose whether what you're adding is A) a Technology Action, B) a character, or C) a Generic Entity Action. For technology actions, you will get the list of technologies as specified in X. For the characters, you will have to have created a character, and then this will autocomplete in the form when you start typing. Extra notes on Generic Entity Action: _A generic entity ("thing") is an entity like a corporation, a government, an image, the creator of a work) where we are not interested in details about race, age, gender, species etc. Established tags: User, Creator, Corporation, Government, Military, Image, Video, Humans. This is a free tagging list for now, so feel free to add more, but please check to see if your tags autocomplete to avoid duplication or almost-identical terms. Also consider using Character instead - e.g. "Group of cyborgs in X" or "Circle Users" if a group has shared characteristics._
 
-**General attitude towards machine vision:**  
-* See [Sentiment](https://github.com/jilltxt/machinevision/wiki/Sentiment). This is the attitude towards the machine vision as implied by or supported by the work itself, if applicable.
+For each Entity, type in one or more verbs that describe the action they are taking. Use -ing verbs when the Entity is active, and either write _Passive _ or use passive verbs (ending in -ed/-t/-d/irregular) if the Entity is the object or target of the action.
+
 ---
 ### Operator of the machine vision  
 **What characterizes the operator(s) of the machine vision technology in this situation?**  
