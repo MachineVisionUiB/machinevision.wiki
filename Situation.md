@@ -1,6 +1,7 @@
 ### Title  
-* Use this format: Title of work + space + parenthesis with the machine vision technology (corresponding to our current taxonomy of [technologies](https://github.com/jilltxt/machinevision/wiki/Technologies-used-and-referenced)). 
+* Use this format: Title of work (2-4 word description of situation). Aim for clarity. See [this discussion](https://github.com/jilltxt/machinevision/issues/67) for details.
 * If there are multiple technologies in one "Situation", use the primary technology in the title's brackets. If it's impossible to separate two technologies, create a new "Situation" for the other. For example: In _Her_, you encounter an AI operating system, a camera gadget, and an AR video game. These are listed as "Her (AI)" and "Her (Augmented reality)" because the camera is not emphasized and enables the operating system. The other two are clearly separate technologies.
+
 
 ---
 ### Overall description  
