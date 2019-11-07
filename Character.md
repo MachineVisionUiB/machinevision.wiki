@@ -1,6 +1,6 @@
 ### How to tag characters:
 * If you want to refer to a fictional character, create a node for the character, then return to the form, start typing the character's name in this field and it will autocomplete and link up. 
-* If the user is a character or the character is a "blank" avatar (e.g. first-person view without any extra information) or a machine without any added features (e.g. the drone in "I spy with my camera eye"), fill in the necessary information in the Situation list, but leave the Character empty.
+* If the user is a character or the character is a "blank" avatar (e.g. first-person view without any extra information), use the "Generic Entity Action: User" in Situations.
 * If the character is a performance by/of a real person, e.g. Joy Buolamwini, write that person's name in quotation marks: "Joy Buolamwini".
 * If a tag doesn't apply, leave it blank.
 
@@ -8,11 +8,35 @@
 ### Current taxonomy:
 **Name:**  
 
-**Customizable:**  
-* If all possible creatures are human, you can choose “customizable human”.  
+**Description:**  
+* Brief description of the character (or role) if appropriate.
 
-**Marginalized:**  
+**Group:** 
+* Tick this box if you are describing a group of people. Leave unticked if the character is an individual. If describing a group, only select characteristics that are shared by the whole group. E.g. mark the group Circle Users as Human, but leave the rest empty.
 
+<table>
+ <tr>
+  <th>Gender</th>
+  <th></th>
+ </tr>
+ <tr>
+  <td>Female</td>
+  <td>Presents as female.</td>
+ </tr>
+ <tr>
+  <td>Male</td>
+  <td>Presents as male. </td>
+ </tr>
+ <tr>
+  <td>Non-binary/Other</td>
+  <td>“Other” refers to fictional genders, such as alien species with three genders or no genders.</td>
+ </tr>
+ <tr>
+  <td>Unknown/Not applicable</td>
+  <td></td>
+ </tr>
+</table>
+<br>
 <table>
  <tr>
   <th>Race/ethnicity</th>
@@ -43,35 +67,12 @@
   <td></td>
  </tr>
  <tr>
-  <td>Person of colour</td>
+  <td>Person of color</td>
   <td></td>
  </tr>
  <tr>
   <td>White</td>
   <td></td>
- </tr>
-</table>
-<br>
-<table>
- <tr>
-  <th>Gender</th>
-  <th></th>
- </tr>
- <tr>
-  <td>Female</td>
-  <td>Presents as female.</td>
- </tr>
- <tr>
-  <td>Male</td>
-  <td>Presents as male. </td>
- </tr>
- <tr>
-  <td>Trans <b><u>(REVISIT)</u></b></td>
-  <td>A character who has changed gender or, for non-humans, a comparable category.</td>
- </tr>
- <tr>
-  <td>Non-binary/other</td>
-  <td>“Other” refers to fictional genders, such as alien species with three genders or no genders.</td>
  </tr>
 </table>
 <br>
@@ -122,37 +123,6 @@
  <tr>
   <td>Elderly</td>
   <td>Senior member of society. Would often be represented as retired or having physical characteristics of age, such as grey hair, failing body etc.</td>
- </tr>
-</table>
-<br>
-<table>
- <tr>
-  <th>Agency</th>
-  <th></th>
- </tr>
- <tr>
-  <td>- None -</td>
-  <td></td>
- </tr>
- <tr>
-  <td>n/a</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Agency decreased by machine vision</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Agency not changed by machine vision</td>
-  <td></td>
- </tr>
- <tr>
-  <td>Agency increased by machine vision</td>
-  <td></td>
- </tr>
- <tr>
-  <td>It's complicated</td>
-  <td></td>
  </tr>
 </table>
 <br>  
