@@ -30,4 +30,4 @@ If there are dominant colours in the visuals of the piece note them. You can als
 Use free tagging to characterize the visual and other stylistic characteristics of the work. 
 
 **Machine P.O.V.**  
-Tick this box if the work directly shows us the machine vision's point of view. For instance, we may see "as though we are a drone" or "through a surveillance camera", or in a novel, we might read a description of what a robot sees focalised through the robot. 
+Tick this box if the work directly shows us the machine vision's point of view, e.g. with grids, graininess, colors or similar features, often when the interface is an actual camera. This box changes _Colours_ and _Aesthetic characteristics_ from situation level to how the machine's actual vision is imagined. If you put on AR or night vision glasses and then suddenly the screen fills up with whatever you see through them, then that is machine P.O.V. Multiple monitors as in _Do Not Feed the Monkeys_ is not machine P.O.V. because the player character is clearly present. GAN generated artworks and AR are context dependent. 
