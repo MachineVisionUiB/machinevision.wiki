@@ -146,7 +146,7 @@
  </tr>
  <tr>
   <td>Science fiction</td>
-  <td></td>
+  <td>Future utopias and dystopias, often linked to technologies that are unavailable at the time of publishing and predicting new uses for technology.</td>
  </tr>
  <tr>
   <td>Sex</td>
