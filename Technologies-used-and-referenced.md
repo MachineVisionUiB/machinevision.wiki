@@ -101,6 +101,10 @@ These are cultural definitions for the purpose of our project, we are not attemp
   <td>CCTV, IP cameras, home surveillance cameras, baby monitors.</td>
  </tr>
  <tr>
+  <td>UGV</td>
+  <td>Remote controlled or autonomous ground vehicle with a camera. Does not carry a human operator. Can include autonomous vehicles.</td>
+ </tr>
+ <tr>
   <td>Virtual reality</td>
   <td>Virtual reality (VR) is an experience taking place within a computer generated reality of immersive environments can be similar to or completely different from the real world. Applications of virtual reality can include entertainment, i.e. gaming, and educational purposes, i.e. medical or military training (Wikipedia definition).</td>
  </tr>
