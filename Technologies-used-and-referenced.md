@@ -41,7 +41,7 @@ These are cultural definitions for the purpose of our project, we are not attemp
   <td>A camera phone is a mobile phone which is able to capture photographs and often record video using one or more built-in digital cameras (Wikipedia definition).</td>
  </tr>
  <tr>
-  <td>Deepfake/td>
+  <td>Deepfake</td>
   <td>Technologies that use machine learning to generate videos that strongly resemble a specific human being. For our purposes, we include for instance art, satire, spoofs, porn and revenge, but not professional uses of synthetic or virtual actors in Hollywood movies.</td>
  </tr>
  <tr>
