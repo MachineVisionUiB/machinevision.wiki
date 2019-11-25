@@ -34,4 +34,5 @@ Tick this box if the work directly shows us the machine vision's point of view, 
 
 ### Tags (we decided upon)
 **Hacking** 
+
 We tag situations with more granular verbs, so, hacking in situation will be restricted to technical hacks (as repurposing existing technology for purposes it was not originally intended for), Cracking can be used when it is illegal. For cultural hacks we use verbs such as: Repurposing, Subverting, Obfuscating, Tricking, Pranking etc. 
