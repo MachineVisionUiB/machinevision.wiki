@@ -98,7 +98,9 @@
  </tr>
  <tr>
   <td>Hacking <b><u>(REVISIT)</u></b></td>
-  <td>Repurposing existing technology for purposes it was not originally intended for. Could also be the gaining of unauthorized access to technological systems and/or data is a key theme. Not necessarily illegal or framed as morally wrong or destructive.</td>
+  <td>
+In topics will use hacking in a more broadly cultural sense including technical hacking (both illegal cracking and and hacking technical systems), as well as cultural hacks, life hacks and artists hacks that are more playful ways to trick, repurpose, subvert or obfuscate any system. By this definition e.g. James Brindle's Autonomous Trap 001 and !Mediengruppe Bitnik DELIVERY FOR MR. ASSANGE would be tagged with hacking.
+</td>
  </tr>
  <tr>
   <td>Horror <b><u>(REVISIT)</u></b></td>
