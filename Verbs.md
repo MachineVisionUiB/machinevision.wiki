@@ -1,7 +1,7 @@
+### General information
 * For each Entity, type in one or more verbs that describe the action they are taking. Use -ing verbs when the Entity is active, and either write _Passive_ or use passive verbs (ending in -ed/-t/-d/irregular) if the Entity is the object or target of the action.
 
-### Verbs (we decided upon)
-Freetagging, but certain verbs are decided upon: 
+### Specific descriptions of certain verbs
 
 **Hacking**: We tag situations with more granular verbs, so, hacking in situation will be restricted to technical hacks (as repurposing existing technology for purposes it was not originally intended for), Cracking can be used when it is illegal. For cultural hacks we use verbs such as: Repurposing, Subverting, Obfuscating, Tricking, Pranking etc. 
 
