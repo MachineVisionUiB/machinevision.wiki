@@ -13,8 +13,8 @@ These are cultural definitions for the purpose of our project, we are not attemp
   <th>Definition</th>
  </tr>
  <tr>
-  <td>3D scans</td>
-  <td>3D images or models produced by surface scanning such as photgrammetry, LiDAR, 3D scanning, etc.</td>
+  <td>3D scans <b><u>(REVISIT on holograms)</u></b></td>
+  <td>3D images or models produced by surface scanning such as photogrammetry, LiDAR, 3D scanning, etc.</td>
  </tr>
  <tr>
   <td>AI: General purpose artificial intelligence</td>
