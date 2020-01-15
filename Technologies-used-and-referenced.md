@@ -13,6 +13,10 @@ These are cultural definitions for the purpose of our project, we are not attemp
   <th>Definition</th>
  </tr>
  <tr>
+  <td>3D scans</td>
+  <td>3D images or models produced by surface scanning such as photgrammetry, LiDAR, 3D scanning, etc.</td>
+ </tr>
+ <tr>
   <td>AI: General purpose artificial intelligence</td>
   <td>Artificial intelligence systems that are capable of performing a broad range of intellectual and cognitive tasks that humans can. A system that can only perform one task, such as facial recognition, video recommendations, conversations with humans, or playing a game, is not general purpose AI, but is likely to use machine learning.</td>
  </tr>
