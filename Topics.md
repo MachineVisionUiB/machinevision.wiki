@@ -89,13 +89,13 @@
   <td>Emotional responses to loss.</td>
  </tr>
  <tr>
-  <td>Hacking <b><u>(REVISIT)</u></b></td>
+  <td>Hacking</td>
   <td>
 In topics will use hacking in a more broadly cultural sense including technical hacking (both illegal cracking and and hacking technical systems), as well as cultural hacks, life hacks and artists hacks that are more playful ways to trick, repurpose, subvert or obfuscate any system. By this definition e.g. James Brindle's Autonomous Trap 001 and !Mediengruppe Bitnik DELIVERY FOR MR. ASSANGE would be tagged with hacking. NOTE: We tag situations with more granular verbs, so, hacking in situation will be restricted to technical hacks (as repurposing existing technology for purposes it was not originally intended for), Cracking can be used when it is illegal. For cultural hacks we use verbs such as: Repurposing, Subverting, Obfuscating, Tricking, Pranking etc.
 </td>
  </tr>
  <tr>
-  <td>Horror <b><u>(REVISIT)</u></b></td>
+  <td>Horror</td>
   <td>Evoke fear, repulsion, disgust, terror and/or works that have elements of the grotesque, eerie, monstrous.</td>
  </tr>
  <tr>
