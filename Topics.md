@@ -61,7 +61,7 @@
   <td>A being with both organic and mechanical/machinic body parts.</td>
  </tr>
  <tr>
-  <td>Dystopian <b><u></u></b></td>
+  <td>Dystopian</td>
   <td>Set in or about an imagined state or society in which there is great suffering or injustice, typically one that is totalitarian or post-apocalyptic.</td>
  </tr>
  <tr>
