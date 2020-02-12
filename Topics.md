@@ -29,10 +29,6 @@
   <td>Self-piloting vehicle, including drones, self-driving cars, delivery bots etc.</td>
  </tr>
  <tr>
-  <td>Biographical <b><u>(REVISIT)</u></b></td>
-  <td>Both autobiographical and biographical. Works narrating the experiences of an actual person, current, past or fictional.</td>
- </tr>
- <tr>
   <td>City</td>
   <td>Urban environments.</td>
  </tr>
