@@ -77,11 +77,11 @@
   <td>Family relationships and the familial tie itself. Can include nuclear family (parents, children), extended family (grandparents, cousins), and even more distant relatives if kinship is important. Could include DNA used to map families. Is not limited to humans, however, our understanding here builds on the human concepts of family, e.g. a group of non-related individuals who refer to themselves as a family (as in the fan fiction trope "chosen family").</td>
  </tr>
  <tr>
-  <td>Free will <b><u>(REVISIT)</u></b></td>
+  <td>Free will</td>
   <td>The individual’s ability to make choices that aren’t predetermined or pre-programmed.</td>
  </tr>
  <tr>
-  <td>Gender <b><u>(REVISIT)</u></b></td>
+  <td>Gender</td>
   <td>Explicitly addressing gender issues, e.g. gender (in)equality, gender identity or gender presentation. Does not works where gender is simply present without being problematised or presented as an important theme in the work itself. Highly sexualised appearance alone is about the protagonist, and should not be tagged in themes, unless it is clearly also a theme.</td>
  </tr>
  <tr>
