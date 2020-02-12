@@ -30,7 +30,7 @@ These are cultural definitions for the purpose of our project, we are not attemp
  </tr>
  <tr>
   <td>Biometrics</td>
-  <td>Technologies used to identify an individual. Can include retina scans, gait recognition, DNA phenotyping, fingerprint scans.</td>
+  <td>Technologies used to identify an individual. Can include retina scans, gait recognition, DNA phenotyping, fingerprint scans. If not used to identify, it might be body scans, e.g. for heart rate visualizations.</td>
  </tr>
  <tr>
   <td>Body scans <b><u>(REVISIT)</u></b></td>
