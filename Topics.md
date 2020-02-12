@@ -127,7 +127,7 @@ In topics will use hacking in a more broadly cultural sense including technical 
   <td>Can be funny, silly, fun, joyful, whimsical. Not only goal-oriented, e.g. <i>Just Dance</i> or <i>Snapchat</i>.</td>
  </tr>
  <tr>
-  <td>Race <b><u>(REVISIT)</u></b></td>
+  <td>Race and ethnicity</b></td>
   <td>Explicitly addresses racial issues, e.g. racial (in)equality, racism, or identity as key themes. Does not necessarily involve skin colour. Art works dealing with physiognomy as racism and basis for discrimination may fit this tag. Also includes prejudice and discrimination against ethnic groups. Can include non-human or fictional groups, e.g. <i>Captain Marvel</i>, which presents racism again the Skrulls, or <i>Binti</i>, where a fictional African group of people are oppressed by other humans and by aliens. <i>Brave New World</i> would not qualify, though it would be tagged with “inequality” (though it doesn’t include machine vision).</td>
  </tr>
  <tr>
