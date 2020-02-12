@@ -18,7 +18,7 @@
  </tr>
  <tr>
   <td>Animals</td>
-  <td></td>
+  <td>A loose category. Include living creatures that are similar to actual Earth animals, but that can include fictional creatures that are clearly not exactly animals, such as Pokemons.</td>
  </tr>
  <tr>
   <td>Automation</td>
