@@ -147,10 +147,6 @@ In topics will use hacking in a more broadly cultural sense including technical 
   <td>Websites and applications which enable users to create and share content or to participate in social networking.</td>
  </tr>
  <tr>
-  <td>Speculative <b><u>(REVISIT)</u></b></td>
-  <td>Emphasis on what could have happened/what could happen, possible scenarios. Can include the improbable or the fairly realistic, and can be imaginative, contrafactual, or fantastic.</td>
- </tr>
- <tr>
   <td>Surveillance</td>
   <td>Watch, monitoring, guard kept over a person, place, group. Spying or supervision, often for the purpose of direction or control, superintendence. Includes sousveillance, coveillance, self-surveillance.</td>
  </tr>
