@@ -25,7 +25,7 @@ These are cultural definitions for the purpose of our project, we are not attemp
   <td>Analogue visual technology is used. Examples include daguerrotypes, polaroids, e.g. as in <i>Shutter</i>.</td>
  </tr>
  <tr>
-  <td>Augmented reality <b><u>(REVISIT)</u></b></td>
+  <td>Augmented reality</td>
   <td>A technology that superimposes a computer-generated image on a user's view of the real world, thus providing a composite view (Wikipedia definition). Does not include the interface of a game that is visible to the player, but for technologies referenced, can include AR as experienced by an avatar in a game, if the avatar recognises the AR. AR is a technology used in Pokemon Go.</td>
  </tr>
  <tr>
