@@ -42,7 +42,7 @@
  </tr>
  <tr>
   <td>Competition</td>
-  <td></td>
+  <td>Can include formal competitions, competitive sports or rivalry.</td>
  </tr>
  <tr>
   <td>Conflict</td>
