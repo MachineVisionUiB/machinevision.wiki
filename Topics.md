@@ -56,10 +56,6 @@
   <td>Crime</td>
   <td>Illegal activity.</td>
  </tr>
- <tr>
-  <td>Critical <b><u>(REVISIT)</u></b></td>
-  <td></td>
- </tr>
 <tr>
   <td>Cyborg</td>
   <td>A being with both organic and mechanical/machinic body parts.</td>
