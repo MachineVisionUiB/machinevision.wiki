@@ -53,7 +53,7 @@
   <td>The awareness by a mind of itself and the world.</td>
  </tr>
  <tr>
-  <td>Crime</td>
+  <td>[Crime](https://machine-vision.no/themes/crime)</td>
   <td>Illegal activity.</td>
  </tr>
 <tr>
