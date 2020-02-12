@@ -65,8 +65,8 @@
   <td>Set in or about an imagined state or society in which there is great suffering or injustice, typically one that is totalitarian or post-apocalyptic.</td>
  </tr>
  <tr>
-  <td>Economy <b><u>(REVISIT)</u></b></td>
-  <td></td>
+  <td>Economy</td>
+  <td>To do with the financial system, e.g. banking, stock market, bitcoin, money etc.</td>
  </tr>
  <tr>
   <td>Empathy</td>
