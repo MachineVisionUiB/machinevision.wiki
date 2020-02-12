@@ -61,7 +61,7 @@
   <td>A being with both organic and mechanical/machinic body parts.</td>
  </tr>
  <tr>
-  <td>Dystopian <b><u>(REVISIT)</u></b></td>
+  <td>Dystopian <b><u></u></b></td>
   <td>Set in or about an imagined state or society in which there is great suffering or injustice, typically one that is totalitarian or post-apocalyptic.</td>
  </tr>
  <tr>
@@ -137,10 +137,6 @@ In topics will use hacking in a more broadly cultural sense including technical 
  <tr>
   <td>Romantic relationship</td>
   <td>Intimate relationships involving desire, love, infatuation, physical and/or emotional attraction.</td>
- </tr>
- <tr>
-  <td>Science fiction</td>
-  <td>Future utopias and dystopias, often linked to technologies that are unavailable at the time of creation and predicting new uses for technology. Very near future is included. Does not include fantasy.</td>
  </tr>
  <tr>
   <td>Sex</td>
