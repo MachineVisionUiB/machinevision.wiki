@@ -18,7 +18,7 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
   <td>Disconcerting, causes unease without immediate clear threat.</td>
  </tr>
  <tr>
-  <td>Dangerous <b><u>(REVISIT)</u></b></td>
+  <td>Dangerous</td>
   <td>Fraught with danger or risk; causing or occasioning danger; perilous, hazardous, risky, unsafe.</td>
  </tr>
  <tr>
@@ -27,10 +27,10 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
  </tr>
  <tr>
   <td>Empowering</td>
-  <td></td>
+  <td>Perceived as increasing agency.</td>
  </tr>
  <tr>
-  <td>Exciting <b><u>(REVISIT)</u></b></td>
+  <td>Exciting</td>
   <td>A positive, enthusiastic attitude.</td>
  </tr>
  <tr>
@@ -62,11 +62,7 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
   <td>Gives false information, deceives.</td>
  </tr>
  <tr>
-  <td>Mixed (DELETE?)</td>
-  <td>Several strong opposing sentiments towards machine vision in the work. Tag the specific sentiments as well as “Mixed”.</td>
- </tr>
- <tr>
-  <td>Neutral <b><u>(REVISIT)</u></b></td>
+  <td>Neutral</td>
   <td>Unbiased, impartial, not taking sides.</td>
  </tr>
  <tr>
@@ -79,7 +75,7 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
  </tr>
  <tr>
   <td>Prosocial</td>
-  <td></td>
+  <td>Supporting social connections, benefits relations.</td>
  </tr>
  <tr>
   <td>Protective</td>
