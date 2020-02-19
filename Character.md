@@ -34,7 +34,7 @@
  </tr>
  <tr>
   <td>Trans</td>
-  <td></td>
+  <td>Someone who has transitioned from one gender to another, or is in the process of doing so.</td>
  </tr>
  <tr>
   <td>Unknown/Not applicable</td>
