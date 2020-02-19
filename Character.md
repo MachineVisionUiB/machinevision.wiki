@@ -33,6 +33,10 @@
   <td>“Other” refers to fictional genders, such as alien species with three genders or no genders.</td>
  </tr>
  <tr>
+  <td>Trans</td>
+  <td></td>
+ </tr>
+ <tr>
   <td>Unknown/Not applicable</td>
   <td></td>
  </tr>
