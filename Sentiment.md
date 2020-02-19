@@ -79,7 +79,7 @@ Consider how the machine vision is portrayed in the work. What is (are) the domi
  </tr>
  <tr>
   <td>Protective</td>
-  <td></td>
+  <td>Keeping someone/something safe from harm.</td>
  </tr>
  <tr>
   <td>Subversive</td>
