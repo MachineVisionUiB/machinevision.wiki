@@ -66,7 +66,7 @@ These are cultural definitions for the purpose of our project, we are not attemp
  </tr>
  <tr>
   <td>Hologram</td>
-  <td>A 3D projection of archived material or real-time events. It usually features humans, nonhumans or terrain and differs from AR in that it's not primarily an interface. Examples include Princess Leia's hologram from _Star Wars_ and the mission briefing hologram from <i>Death Stranding</i>. Will often overlap with "Augmented reality", such as with the arena models from _The Hunger Games_.</td>
+  <td>A 3D projection of archived material or real-time events. It usually features humans, nonhumans or terrain and differs from AR in that it's not primarily an interface. Examples include Princess Leia's hologram from <i>Star Wars</i> and the mission briefing hologram from <i>Death Stranding</i>. Will often overlap with "Augmented reality", such as with the arena models from <i>The Hunger Games</i>.</td>
  </tr>
  <tr>
   <td>Image generation <b><u>(REVISIT)</u></b></td>
