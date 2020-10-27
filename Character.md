@@ -1,4 +1,5 @@
 ### How to tag characters:
+* Remember that characters are agents where we want to capture more than "just humans". If you need generic humans, it's an entity, use the "Humans in general" in the the "Generic Entity Action" in [Situations](https://github.com/jilltxt/machinevision/wiki/Situation).
 * If you want to refer to a fictional character, create a node for the character, then return to the form, start typing the character's name in this field and it will autocomplete and link up. 
 * If the user is a character or the character is a "blank" avatar (e.g. first-person view without any extra information), use the "Generic Entity Action: User" in [Situations](https://github.com/jilltxt/machinevision/wiki/Situation).
 * If the character is a performance by/of a real person, e.g. Joy Buolamwini, write that person's name in quotation marks: "Joy Buolamwini".
