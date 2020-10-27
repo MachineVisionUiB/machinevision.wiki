@@ -19,7 +19,7 @@ See [Screenshot and multimedia](https://github.com/jilltxt/machinevision/wiki/Sc
 * You can add multiple in one Situation.
 * For technology actions, you will get the list of technologies as specified in [Technologies](https://github.com/jilltxt/machinevision/wiki/Technologies-used-and-referenced). You can tag multiple technologies working as an assemblage by clicking CTRL in Windows.
 * For the [characters](https://github.com/jilltxt/machinevision/wiki/Character), you will have to have created a character, and then this will autocomplete in the form when you start typing.
-* Generic Entity Action: A generic entity ("thing") is an entity where we are not interested in details about race, age, gender, species, etc. Established tags: _Corporation, Creator, Government, Humans in general, Image, Law enforcement, Military, Object, User_. The list autocompletes.
+* Generic Entity Action: A generic entity ("thing") is an entity where we are not interested in details about race, age, gender, species, etc. Established tags: _Corporation, Creator, Environment, Government, Humans in general, Image, Law enforcement, Military, Object, User_. The list autocompletes.
 * For each Entity, type in one or more verbs that describe the action they are taking. See more information [here](https://github.com/jilltxt/machinevision/wiki/Verbs/).
 
 ### Aesthetics and interface
