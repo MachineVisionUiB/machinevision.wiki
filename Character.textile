@@ -77,7 +77,7 @@
  </tr>
  <tr>
   <td>Unknown/Not applicable</td>
-  <td></td>
+  <td>It's not made clear in the work, or it's not relevant for this character, or we aren't sure whether it's made explicit in the work.</td>
  </tr>
  <tr>
 </table>
