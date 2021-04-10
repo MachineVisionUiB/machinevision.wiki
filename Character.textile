@@ -68,11 +68,6 @@
   <td>Multiple/Complex <b><u>(REVISIT)</u></b></td>
   <td></td>
  </tr>
- <tr>
-  <td>Not specified</td>
-  <td></td>
- </tr>
- <tr>
   <td>Person of color</td>
   <td></td>
  </tr>
@@ -80,6 +75,11 @@
   <td>White</td>
   <td></td>
  </tr>
+ <tr>
+  <td>Unknown/Not applicable</td>
+  <td></td>
+ </tr>
+ <tr>
 </table>
 <br>
 <table>
@@ -107,6 +107,11 @@
   <td>Machine</td>
   <td>Includes robots and androids, as well as AI systems etc.</td>
  </tr>
+ <tr>
+  <td>Unknown/Not applicable</td>
+  <td></td>
+ </tr>
+ <tr>
 </table>
 <br>
 <table>
@@ -130,6 +135,11 @@
   <td>Elderly</td>
   <td>Senior member of society. Would often be represented as retired or having physical characteristics of age, such as grey hair, failing body etc.</td>
  </tr>
+ <tr>
+  <td>Unknown/Not applicable</td>
+  <td></td>
+ </tr>
+ <tr>
 </table>
 <br>  
 
