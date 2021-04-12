@@ -110,7 +110,7 @@ These are cultural definitions for the purpose of our project, we are not attemp
  </tr>
  <tr>
   <td>UGV</td>
-  <td>Remote controlled or autonomous ground vehicle with a camera. Does not carry a human operator. Can include autonomous vehicles and drones that work underground or under water.</td>
+  <td>Remote controlled or autonomous ground vehicle with a camera. Does not carry a human operator. Can include autonomous vehicles and drones that work underground or underwater.</td>
  </tr>
  <tr>
   <td>Virtual reality</td>
